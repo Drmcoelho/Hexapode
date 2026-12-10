@@ -13,6 +13,7 @@ REPO = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(REPO, "scripts"))
 import validate_assets as va  # noqa: E402
 import check_arm_integration as ca  # noqa: E402
+import normalize_assets as na  # noqa: E402
 
 GATES_PENDING = "{visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}"
 GATES_OK = "{visual_consistency: approved, clinical_accuracy: approved, didactic_function: approved, accessibility: approved, responsive_legibility: approved, metadata_completeness: complete, no_duplication: approved}"
@@ -29,7 +30,7 @@ class Fixture:
     def __init__(self):
         self.root = tempfile.mkdtemp()
         os.makedirs(os.path.join(self.root, "manifests"))
-        for f in ("asset-schema.yml", "arms.yml"):
+        for f in ("asset-schema.yml", "arms.yml", "audiences.yml"):
             shutil.copy(os.path.join(REPO, "manifests", f), os.path.join(self.root, "manifests", f))
         with open(os.path.join(self.root, "manifests/assets.yml"), "w") as fh:
             fh.write("production: {total_assets: 10}\ncycle_index:\n- {id: G001, theme: Teste, status: generated}\n")
@@ -153,6 +154,27 @@ class ValidatorTests(unittest.TestCase):
             "production: {total_assets: 10}\ncycle_index:\n- {id: G001, theme: Teste, status: approved}\n")
         self.assertIn("MANIFEST_STATUS", self.fx.codes()[0])
 
+    def test_consumers_is_deprecated(self):
+        self.fx.asset(2, extra="consumers: [Cardio]\n")
+        self.assertIn("META_DEPRECATED", self.fx.codes()[0])
+
+    def test_audience_and_arm_hint_vocabulary(self):
+        self.fx.asset(2, extra="audiences: [Cardiologia, Cardiologya]\narm_hints: [ventila, octo]\n")
+        errs, _ = self.fx.codes()
+        self.assertEqual(errs["AUDIENCE_UNKNOWN"], 1)
+        self.assertEqual(errs["ARM_HINT_UNKNOWN"], 1)
+
+    def test_plan_suggestions_are_checked(self):
+        open(os.path.join(self.fx.root, "manifests/integration-plan.yml"), "w").write(
+            "assets:\n- {id: HEX-G001-001, status: pending, suggested: [{arm: ventila, module: ventila9.html}]}\n"
+            "- {id: HEX-G001-002, status: pending, suggested: [{arm: ventila, module: filtra3.html}]}\n"
+            "- {id: HEX-G009-999, status: pending}\n"
+            "- {id: HEX-G001-003, status: linked}\n")
+        errs, _ = self.fx.codes()
+        self.assertEqual(errs["PLAN_INVALID"], 1)
+        self.assertEqual(errs["PLAN_UNKNOWN_ID"], 1)
+        self.assertEqual(errs["PLAN_STALE"], 1)
+
     def test_deterministic(self):
         a, b = self.fx.run(), self.fx.run()
         self.assertEqual(a, b)
@@ -200,6 +222,59 @@ class ArmIntegrationTests(unittest.TestCase):
 
     def test_module_missing(self):
         self.assertIn("HEX_MODULE_MISSING", self.run_check()[1])
+
+    def test_plan_module_must_exist_in_arm(self):
+        self.write('<figure data-hex="HEX-G001-001"><figcaption>Fig. 3</figcaption></figure>')
+        open(os.path.join(self.fx.root, "manifests/integration-plan.yml"), "w").write(
+            "assets:\n- {id: HEX-G001-002, status: pending, suggested: [{arm: ventila, module: ventila9.html}]}\n")
+        out = self.run_check()[1]
+        self.assertIn("PLAN_MODULE_MISSING", out)
+        open(os.path.join(self.arm, "ventila9.html"), "w").write("<p/>")
+        self.assertEqual(self.run_check()[0], 0)
+
+
+class NormalizeTests(unittest.TestCase):
+    AUD = {"aliases": {"Cardio": "Cardiologia", "Emergencias": "Emergências"},
+           "arm_names": {"Ventila": "ventila"}, "vocabulary": ["Cardiologia", "Emergências"]}
+
+    def norm(self, d):
+        return na.normalize(d, "advanced", "A039", "HEX-A039-382", {"A039": "Ultrassom Avançado"}, self.AUD)
+
+    def test_heals_comma_split_and_maps_fields(self):
+        d = {"id": "HEX-A039-382", "concept": "Doppler", "status": "generated", "layer": "A",
+             "canonical_source": "HEX-G019-82", "prompt_canonical": "p", "alt_text": "a",
+             "overlay": {"title": "Doppler", "subtitle": "Direção", "velocidade e aliasing": None},
+             "consumers": ["Ventila", "Cardio", "Emergencias", "Cardiologia"],
+             "review": ["clinical_accuracy"], "theme": "Ultrassom Avançado",
+             "exports_pending": ["base-art.png", "thumbnail.webp"]}
+        n = self.norm(d)
+        self.assertEqual(n["overlay"]["subtitle"], "Direção, velocidade e aliasing")
+        self.assertEqual(n["origin"], ["HEX-G019-082"])
+        self.assertEqual((n["prompt"], n["alt"], n["layer"], n["cycle"]), ("p", "a", "advanced", "A039"))
+        self.assertEqual(n["audiences"], ["Cardiologia", "Emergências"])
+        self.assertEqual(n["arm_hints"], ["ventila"])
+        self.assertNotIn("theme", n)
+        self.assertEqual(set(n["review_gates"].values()), {"pending"})
+        self.assertEqual(n["status"], "generated")
+
+    def test_idempotent(self):
+        d = {"id": "HEX-A039-382", "concept": "C: x", "status": "generated", "alt": "a",
+             "overlay": "embedded_svg", "consumers": ["Cardio"],
+             "review_gates": {"accessibility": "present", "clinical_accuracy": "complete"},
+             "exports_pending": ["base-art.png"]}
+        once = na.dump(self.norm(d))
+        import yaml
+        twice = na.dump(self.norm(yaml.safe_load(once)))
+        self.assertEqual(once, twice)
+        g = yaml.safe_load(once)["review_gates"]
+        self.assertEqual((g["accessibility"], g["clinical_accuracy"]), ("ready", "complete"))
+
+    def test_aborts_on_unknown_or_divergent(self):
+        base = {"id": "HEX-A039-382", "concept": "c", "status": "generated"}
+        for bad in ({"misterio": 1}, {"alt": "a", "alt_text": "b"}, {"source": "outra.svg"},
+                    {"consumers": ["Inexistente"]}, {"title": "T", "overlay": {"title": "U"}}):
+            with self.assertRaises(na.Abort, msg=str(bad)):
+                self.norm({**base, **bad})
 
 
 if __name__ == "__main__":

@@ -1,0 +1,104 @@
+# Regras de SUGESTÃO de módulo para o plano de integração.
+#
+# Cada regra: padrão (regex, sem acento, minúsculas) testado contra
+# `concept` + `overlay.subtitle` do ativo → módulo candidato de um braço.
+# Gera manifests/integration-plan.yml (scripts/build_integration_plan.py).
+#
+# Uma sugestão NÃO é vínculo. Vínculo é `integrations` no asset.yml, só depois
+# de a figura estar `integrated` e de o módulo exibi-la com data-hex e "Fig. N"
+# (o CI confere os dois lados). O número da figura fica sempre pendente aqui.
+#
+# Ciclos de identidade visual (G001, A021) não recebem sugestão: são design system.
+#
+# Títulos dos módulos conferidos nos repositórios em 2026-12-10.
+schema_version: 1
+skip_cycles: [G001, A021]
+rules:
+  # --- Ventila (Respira/ventilaN.html)
+  - {match: 'assincron|ciclagem (precoce|tardia)|auto-?trigger|reverse trigger|breath stacking|duplo disparo|double trigger|esforco ineficaz|fome de fluxo', arm: ventila, module: ventila9.html}
+  - {match: 'curvas? (de )?(pressao|fluxo|volume)|pausa (inspiratoria|expiratoria)|plateau|plato', arm: ventila, module: ventila3.html}
+  - {match: '\bloops?\b|pressao-volume|fluxo-volume', arm: ventila, module: ventila4.html}
+  - {match: '\bvcv\b|controlada a volume|volume controlado(?! regulado)', arm: ventila, module: ventila5.html}
+  - {match: '\bpcv\b|controlada a pressao|pressao controlada', arm: ventila, module: ventila6.html}
+  - {match: '\bprvc\b|regulado a pressao|modos? adaptativ', arm: ventila, module: ventila7.html}
+  - {match: '\bpsv\b|pressao de suporte|\bcpap\b|\bsimv\b', arm: ventila, module: ventila8.html}
+  - {match: 'bloqueio neuromuscular|sedacao|p-?sili|\bvidd\b', arm: ventila, module: ventila10.html}
+  - {match: 'desmame|extubacao|\bsbt\b|respiracao espontanea|\brsbi\b', arm: ventila, module: ventila12.html}
+  - {match: 'traqueostomia', arm: ventila, module: ventila13.html}
+  - {match: '\bsdra\b|\bards\b', arm: ventila, module: ventila17.html}
+  - {match: 'auto-?peep|hiperinsuflacao dinamica|mal asmatico|\bdpoc\b|obstrutivo grave', arm: ventila, module: ventila18.html}
+  - {match: 'coracao-pulmao|interacao cardiopulmonar', arm: ventila, module: ventila19.html}
+  - {match: 'hipertensao intracraniana|\bpic\b|neuroventila', arm: ventila, module: ventila20.html}
+  - {match: '\bprona\b|posicao prona', arm: ventila, module: ventila21.html}
+  - {match: '\baprv\b', arm: ventila, module: ventila22.html}
+  - {match: '\becmo\b|ecco2r', arm: ventila, module: ventila23.html}
+  - {match: 'obesidade|gestacao|gestante|pressao intra-?abdominal|compartimental abdominal', arm: ventila, module: ventila24.html}
+  - {match: 'neonat|pediatr', arm: ventila, module: ventila25.html}
+  - {match: 'transporte (intra|inter)-?hospitalar|transporte do paciente|ventilador de transporte', arm: ventila, module: ventila26.html}
+  - {match: 'fibrose pulmonar|pulmao restritivo|intersticial', arm: ventila, module: ventila27.html}
+  - {match: 'circuito do ventilador|tubo endotraqueal|\bcuff\b|balonete', arm: ventila, module: ventila2.html}
+  # --- Respira (Respira/mvpN-interativo.html e sub-séries)
+  - {match: 'complacencia|resistencia d?as vias|constante de tempo|trabalho respiratorio|equacao do movimento', arm: respira, module: mvp1-interativo.html}
+  - {match: 'hemoglobina|curva de dissociacao|efeito bohr|\bp50\b', arm: respira, module: mvp2-interativo.html}
+  - {match: '\bv/?q\b|ventilacao-perfusao|\bshunt\b|espaco morto|vasoconstricao pulmonar hipoxica', arm: respira, module: mvp3-interativo.html}
+  - {match: 'gasometria|anion gap|\bwinter\b|delta-?delta', arm: respira, module: mvp4-interativo.html}
+  - {match: 'surfactante|laplace|recrutamento alveolar|atelectasia', arm: respira, module: mvp5-interativo.html}
+  - {match: 'oxigenoterapia|alto fluxo|\bcnaf\b|\bvni\b|ventilacao nao invasiva', arm: respira, module: mvp8-interativo.html}
+  - {match: 'volumes? pulmonares|capacidade vital|capacidade residual', arm: respira, module: respira-ponte-01-volumes-capacidades.html}
+  - {match: 'espirometria', arm: respira, module: respira-ponte-02-espirometria.html}
+  - {match: '\bdlco\b|capacidade de difusao', arm: respira, module: respira-ponte-04-dlco.html}
+  - {match: 'pneumoconiose|poeiras? mineral', arm: respira, module: respira-ocupacional-02-poeiras-minerais.html}
+  - {match: 'asma ocupacional', arm: respira, module: respira-ocupacional-04-asma-ocupacional.html}
+  - {match: 'silicose', arm: respira, module: respira-ocupacional-05-silicose-jateamento.html}
+  # --- Perfunde (Choca/perfundeN.html)
+  - {match: 'conteudo (arterial )?de o2|\bcao2\b', arm: perfunde, module: perfunde1.html}
+  - {match: '\bdo2\b|\bvo2\b|entrega de oxigenio|consumo de oxigenio', arm: perfunde, module: perfunde8.html}
+  - {match: 'guyton|retorno venoso', arm: perfunde, module: perfunde4.html}
+  - {match: 'frank-?starling', arm: perfunde, module: perfunde6.html}
+  - {match: 'pos-?carga', arm: perfunde, module: perfunde7.html}
+  - {match: 'monitorizacao hemodinamica|variacao da pressao de pulso|\bvpp\b|termodiluicao|swan-?ganz|\bpvc\b', arm: perfunde, module: perfunde10.html}
+  - {match: '\bpocus\b|ultrassom hemodinamico|\bvti\b', arm: perfunde, module: perfunde11.html}
+  - {match: 'microcircula', arm: perfunde, module: perfunde12.html}
+  - {match: 'lactato', arm: perfunde, module: perfunde13.html}
+  - {match: 'choque hipovolemico', arm: perfunde, module: perfunde14.html}
+  - {match: 'choque hemorragico|hemorragia', arm: perfunde, module: perfunde15.html}
+  - {match: 'choque cardiogenico', arm: perfunde, module: perfunde16.html}
+  - {match: 'ventriculo direito', arm: perfunde, module: perfunde17.html}
+  - {match: 'choque obstrutivo', arm: perfunde, module: perfunde18.html}
+  - {match: 'tamponamento|tromboembolismo|\btep\b|pneumotorax', arm: perfunde, module: perfunde19.html}
+  - {match: 'choque distributivo|vasoplegia', arm: perfunde, module: perfunde20.html}
+  - {match: 'choque septico|\bsepse\b', arm: perfunde, module: perfunde21.html}
+  - {match: 'anafila|choque neurogenico', arm: perfunde, module: perfunde22.html}
+  - {match: 'ressuscitacao volemica|fluidorresponsiv|prova de volume|elevacao passiva', arm: perfunde, module: perfunde25.html}
+  - {match: 'noradrenalina|norepinefrina|adrenalina|epinefrina|dopamina|fenilefrina', arm: perfunde, module: perfunde28b.html}
+  - {match: 'vasopressina', arm: perfunde, module: perfunde28c.html}
+  - {match: 'dobutamina', arm: perfunde, module: perfunde28e.html}
+  - {match: 'milrinona|levosimendan|nitroprussiato|nitroglicerina', arm: perfunde, module: perfunde28f.html}
+  # --- Filtra (Filtra/filtra0–18.html)
+  - {match: 'compartimentos? (do )?liquido|agua corporal|fluidoterapia|cristaloide|soro fisiologico|ringer', arm: filtra, module: filtra0.html}
+  - {match: '\bnefron\b', arm: filtra, module: filtra1.html}
+  - {match: 'hemodinamica renal|autorregulacao renal|tubuloglomerular', arm: filtra, module: filtra2.html}
+  - {match: 'glomerul|proteinuria', arm: filtra, module: filtra3.html}
+  - {match: 'tubulo proximal|\bsglt2\b|acetazolamida|manitol', arm: filtra, module: filtra5.html}
+  - {match: 'alca de henle|furosemida|diureticos? de alca', arm: filtra, module: filtra6.html}
+  - {match: 'tiazid', arm: filtra, module: filtra7.html}
+  - {match: 'ducto coletor|aldosterona|espironolactona|vaptano', arm: filtra, module: filtra8.html}
+  - {match: 'hiponatremia|hipernatremia|disnatremia|agua livre', arm: filtra, module: filtra10.html}
+  - {match: 'potassio|hipercalemia|hipocalemia', arm: filtra, module: filtra11.html}
+  - {match: 'hipercalcemia|hipocalcemia|hiperfosfatemia|magnesio', arm: filtra, module: filtra12.html}
+  - {match: 'acidose tubular|acido-base renal', arm: filtra, module: filtra13.html}
+  - {match: '\braas\b|renina|angiotensina', arm: filtra, module: filtra14.html}
+  - {match: 'lesao renal aguda|\blra\b|insuficiencia renal aguda', arm: filtra, module: filtra16.html}
+  # --- Dialisa (Filtra/filtra19–39.html)
+  - {match: 'acesso vascular para dialise|fistula arteriovenosa|cateter de (hemo)?dialise', arm: dialisa, module: filtra20.html}
+  - {match: '\bhemodialise\b', arm: dialisa, module: filtra22.html}
+  - {match: 'hipotensao intradialitica', arm: dialisa, module: filtra24.html}
+  - {match: '\btrrc\b|\bcrrt\b|\bcvvh|hemofiltracao|terapia renal continua|terapia renal substitutiva continua', arm: dialisa, module: filtra27.html}
+  - {match: 'citrato', arm: dialisa, module: filtra29.html}
+  - {match: 'dialise peritoneal', arm: dialisa, module: filtra30.html}
+  - {match: 'intoxicac.*dialis|\blitio\b|metanol|etilenoglicol|salicilato', arm: dialisa, module: filtra33.html}
+  - {match: 'desequilibrio dialitico', arm: dialisa, module: filtra34.html}
+  - {match: 'indicac.*(dialise|\btrs\b)|aeiou', arm: dialisa, module: filtra35.html}
+  - {match: 'cardiorrenal', arm: dialisa, module: filtra37.html}
+  # --- CAD
+  - {match: 'cetoacidose|\bcad\b|hiperosmolar|\bhhs\b|sem insulina', arm: cad, module: app/index.html}

@@ -22,6 +22,10 @@ jobs:
       - run: pip install 'pyyaml>=6'
       - name: Testes do validador
         run: python -m unittest discover -s tests -v
+      - name: asset.yml na forma canônica
+        run: python scripts/normalize_assets.py --check
+      - name: Plano de integração atualizado
+        run: python scripts/build_integration_plan.py --check
       - name: Validar ativos
         run: python scripts/validate_assets.py --json validation-report.json
       - name: Relatório

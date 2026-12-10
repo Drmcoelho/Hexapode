@@ -127,6 +127,8 @@ def validate(root: str) -> tuple[Report, dict]:
     schema = load_yaml(os.path.join(root, "manifests/asset-schema.yml"))
     arms = load_yaml(os.path.join(root, "manifests/arms.yml"))["arms"]
     manifest = load_yaml(os.path.join(root, "manifests/assets.yml"))
+    aud_path = os.path.join(root, "manifests/audiences.yml")
+    vocab = set(load_yaml(aud_path)["vocabulary"]) if os.path.exists(aud_path) else None
     rep = Report()
     layers = schema["layers"]
     folder_to_layer = {v["folder"]: k for k, v in layers.items()}
@@ -253,6 +255,16 @@ def validate(root: str) -> tuple[Report, dict]:
 
             for c in data.get("consumers") or []:
                 consumer_forms[norm_label(c)].add(str(c))
+            for k in schema.get("deprecated", []):
+                if k in data:
+                    rep.err("META_DEPRECATED", aid, f"campo descontinuado: {k} (ver manifests/asset-schema.yml)")
+            if vocab is not None:
+                for c in data.get("audiences") or []:
+                    if c not in vocab:
+                        rep.err("AUDIENCE_UNKNOWN", aid, f"audience fora do vocabulário: {c!r}")
+            for h in data.get("arm_hints") or []:
+                if h not in arms:
+                    rep.err("ARM_HINT_UNKNOWN", aid, f"arm_hint '{h}' não está em manifests/arms.yml")
 
             concept = str(data.get("concept") or "").strip()
             if concept:
@@ -357,6 +369,23 @@ def validate(root: str) -> tuple[Report, dict]:
             real = sum(1 for cnt in per_cycle_status.values() for s, n in cnt.items() if s in ("approved", "integrated") for _ in range(n))
             if claimed != real:
                 rep.warn("MANIFEST_COMPLETED", "-", f"production.completed_assets={claimed}, mas {real} ativo(s) approved/integrated")
+
+    # ---- plano de integração (gerado): sugestões precisam apontar para braço/módulo válidos
+    plan_path = os.path.join(root, "manifests/integration-plan.yml")
+    if os.path.exists(plan_path):
+        plan = load_yaml(plan_path) or {}
+        for e in plan.get("assets") or []:
+            pid = e.get("id")
+            if pid not in seen_ids:
+                rep.err("PLAN_UNKNOWN_ID", str(pid), "plano cita ativo inexistente")
+            if e.get("status") not in ("pending", "linked"):
+                rep.err("PLAN_STATUS", str(pid), f"status de plano inválido: {e.get('status')!r}")
+            for s_ in e.get("suggested") or []:
+                arm = arms.get(s_.get("arm"))
+                if arm is None or not re.search(arm["module_pattern"], str(s_.get("module"))):
+                    rep.err("PLAN_INVALID", str(pid), f"sugestão inválida: {s_}")
+            if e.get("status") == "linked" and pid not in integrations_index:
+                rep.err("PLAN_STALE", str(pid), "plano diz 'linked', mas o asset.yml não declara integrations")
 
     extra = {"integrations": {a: [list(x) for x in v] for a, v in sorted(integrations_index.items())}}
     return rep, extra

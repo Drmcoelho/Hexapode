@@ -1,0 +1,2231 @@
+# GERADO por scripts/build_integration_plan.py — não editar à mão.
+# Fila de vínculos pendentes Hexápode → braços. Ver docs/VALIDACAO.md.
+#
+#   arm_hints   braço citado no metadado antigo (consumers); pista, não vínculo
+#   suggested   módulo sugerido por regra de manifests/module-topics.yml; precisa de
+#               confirmação humana (a regra casa palavra, não intenção didática)
+#   status      pending  → nada confirmado (módulo e Fig. N a decidir)
+#               linked   → o asset.yml já declara `integrations` (copiado, não sugerido)
+schema_version: 1
+summary: {assets: 600, linked: 0, pending_with_suggestion: 183, pending_without_suggestion: 417}
+assets:
+- id: HEX-A021-201
+  concept: Paleta oficial aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-202
+  concept: Tipografia aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-203
+  concept: Biblioteca de ícones aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-204
+  concept: Corpo humano masculino aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-205
+  concept: Corpo humano feminino aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-206
+  concept: Corpo infantil aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-207
+  concept: Grid editorial aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-208
+  concept: Sistema de setas aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-209
+  concept: Sistema de cores aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A021-210
+  concept: Templates aplicados
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-211
+  concept: Traqueia avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-212
+  concept: Brônquios avançados
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-213
+  concept: Bronquíolos avançados
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-214
+  concept: Ácino pulmonar avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-215
+  concept: Alvéolo avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-216
+  concept: Pleura avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-217
+  concept: Diafragma avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-218
+  concept: Caixa torácica avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-219
+  concept: Intercostais avançados
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A022-220
+  concept: Árvore traqueobrônquica avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-221
+  concept: Lobos pulmonares avançados
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-222
+  concept: Segmentos broncopulmonares avançados
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-223
+  concept: Hilo pulmonar avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-224
+  concept: Rede capilar alveolar avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-225
+  concept: Pneumócito tipo I avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-226
+  concept: Pneumócito tipo II avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-227
+  concept: Surfactante pulmonar avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp5-interativo.html}
+- id: HEX-A023-228
+  concept: Membrana alvéolo-capilar avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A023-229
+  concept: Linfáticos pulmonares avançados
+  arm_hints: [respira]
+  status: pending
+- id: HEX-A023-230
+  concept: Circulação pulmonar avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A024-231
+  concept: Inspiração — expansão torácica
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A024-232
+  concept: Inspiração — contração diafragmática
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A024-233
+  concept: Expiração — recuo elástico
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A024-234
+  concept: Pressões respiratórias
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A024-235
+  concept: Volumes e fluxos pulmonares
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A024-236
+  concept: Complacência pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-A024-237
+  concept: Resistência das vias aéreas
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-A024-238
+  concept: Tensão superficial e surfactante
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp5-interativo.html}
+- id: HEX-A024-239
+  concept: Relação ventilação/perfusão
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A024-240
+  concept: Trabalho respiratório
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-A025-241
+  concept: Difusão alveolar de gases
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A025-242
+  concept: Transporte de oxigênio no sangue
+  arm_hints: [respira]
+  status: pending
+- id: HEX-A025-243
+  concept: Curva de dissociação da oxiemoglobina
+  arm_hints: [respira]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp2-interativo.html}
+- id: HEX-A025-244
+  concept: Efeito Bohr
+  arm_hints: [respira]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp2-interativo.html}
+- id: HEX-A025-245
+  concept: Controle da ventilação
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A025-246
+  concept: Desenvolvimento da complacência pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-A025-247
+  concept: Vasoconstrição pulmonar hipóxica
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp3-interativo.html}
+- id: HEX-A025-248
+  concept: Shunt e espaço morto
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp3-interativo.html}
+- id: HEX-A025-249
+  concept: Formas de transporte do CO2
+  arm_hints: [respira]
+  status: pending
+- id: HEX-A025-250
+  concept: Troca de CO2 entre tecidos e pulmões
+  arm_hints: [respira]
+  status: pending
+- id: HEX-A026-251
+  concept: Ventilador mecânico avançado
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-A026-252
+  concept: Circuito ventilatório avançado
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-A026-253
+  concept: Tubo orotraqueal avançado
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A026-254
+  concept: Traqueostomia avançada
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila13.html}
+- id: HEX-A026-255
+  concept: Máscara facial avançada
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-A026-256
+  concept: Máscara total-face avançada
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-A026-257
+  concept: Cânula nasal avançada
+  arm_hints: [respira]
+  status: pending
+- id: HEX-A026-258
+  concept: HFNC avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A026-259
+  concept: HME avançado
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-A026-260
+  concept: Umidificador aquecido avançado
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-A027-261
+  concept: Fluxo × tempo avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A027-262
+  concept: Pressão × tempo avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A027-263
+  concept: Volume × tempo avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A027-264
+  concept: Loop pressão × volume avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila4.html}
+- id: HEX-A027-265
+  concept: Loop fluxo × volume avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila4.html}
+- id: HEX-A027-266
+  concept: Pausa inspiratória e plateau
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila3.html}
+- id: HEX-A027-267
+  concept: Auto-PEEP avançada
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-A027-268
+  concept: Trigger avançado
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A027-269
+  concept: Ciclagem avançada
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A027-270
+  concept: Driving pressure avançada
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A028-271
+  concept: VCV avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila5.html}
+- id: HEX-A028-272
+  concept: PCV avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila6.html}
+- id: HEX-A028-273
+  concept: PSV avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-A028-274
+  concept: SIMV avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-A028-275
+  concept: PRVC avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila7.html}
+- id: HEX-A028-276
+  concept: APRV avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila22.html}
+- id: HEX-A028-277
+  concept: CPAP avançado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-A028-278
+  concept: BiPAP avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A028-279
+  concept: HFOV avançado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A028-280
+  concept: VNI avançada
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp8-interativo.html}
+- id: HEX-A029-281
+  concept: Disparo ineficaz
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-A029-282
+  concept: Duplo disparo
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A029-283
+  concept: Reverse trigger
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A029-284
+  concept: Auto-trigger
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A029-285
+  concept: Fome de fluxo
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A029-286
+  concept: Ciclagem precoce
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A029-287
+  concept: Ciclagem tardia
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A029-288
+  concept: Breath stacking
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A029-289
+  concept: Auto-PEEP dinâmica
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-A029-290
+  concept: Correção das assincronias
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-A030-291
+  concept: DPOC — fisiopatologia avançada
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-A030-292
+  concept: Asma — fisiopatologia avançada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A030-293
+  concept: Fibrose pulmonar idiopática
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila27.html}
+- id: HEX-A030-294
+  concept: SDRA — fases e mecânica
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila17.html}
+- id: HEX-A030-295
+  concept: Bronquiectasias — ciclo vicioso
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A030-296
+  concept: Pneumotórax — fisiopatologia
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- id: HEX-A030-297
+  concept: Derrame pleural — fisiopatologia
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A030-298
+  concept: Tromboembolia pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A030-299
+  concept: Hipertensão pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A030-300
+  concept: Infecções respiratórias graves
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-A031-301, concept: Mallampati avançado, status: pending}
+- {id: HEX-A031-302, concept: Cormack–Lehane avançado, status: pending}
+- {id: HEX-A031-303, concept: Manipulação laríngea externa, status: pending}
+- id: HEX-A031-304
+  concept: Posição de rampa
+  arm_hints: [respira]
+  status: pending
+- id: HEX-A031-305
+  concept: Cuff traqueal avançado
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila2.html}
+- {id: HEX-A031-306, concept: Videolaringoscopia avançada, status: pending}
+- {id: HEX-A031-307, concept: Bougie avançado, status: pending}
+- {id: HEX-A031-308, concept: Dispositivo supraglótico avançado, status: pending}
+- {id: HEX-A031-309, concept: Cricotireoidostomia de emergência, status: pending}
+- {id: HEX-A031-310, concept: Sequência rápida de intubação, status: pending}
+- id: HEX-A032-311
+  concept: Interpretação sistemática da gasometria
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp4-interativo.html}
+- {id: HEX-A032-312, concept: Distúrbios ácido-base primários, status: pending}
+- {id: HEX-A032-313, concept: Compensações esperadas, status: pending}
+- id: HEX-A032-314
+  concept: Fórmula de Winter
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp4-interativo.html}
+- id: HEX-A032-315
+  concept: Ânion gap e causas
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp4-interativo.html}
+- {id: HEX-A032-316, concept: Delta gap, status: pending}
+- id: HEX-A032-317
+  concept: Gradiente alvéolo-arterial
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A032-318
+  concept: Relação PaO2/FiO2
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A032-319
+  concept: Conteúdo arterial e oferta de oxigênio
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A032-320
+  concept: Lactato e depuração
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde13.html}
+- id: HEX-A033-321
+  concept: 'Pré-carga: determinantes e avaliação'
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A033-322
+  concept: 'Pós-carga: ventrículo e impedância arterial'
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde7.html}
+- id: HEX-A033-323
+  concept: Débito cardíaco e seus componentes
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A033-324
+  concept: Pressão arterial média e perfusão orgânica
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A033-325
+  concept: Retorno venoso e pressão sistêmica média
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde4.html}
+- id: HEX-A033-326
+  concept: Frank-Starling e responsividade a fluidos
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde6.html}
+- id: HEX-A033-327
+  concept: Vasoplegia e perda de tônus vascular
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde20.html}
+- id: HEX-A033-328
+  concept: Perfis hemodinâmicos do choque
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A033-329
+  concept: Microcirculação e heterogeneidade de fluxo
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde12.html}
+- id: HEX-A033-330
+  concept: Oferta, consumo e extração de oxigênio
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-A034-331, concept: 'Parada cardiorrespiratória: cadeia de sobrevivência e ritmos', status: pending}
+- {id: HEX-A034-332, concept: 'Síndrome coronariana aguda: oclusão, isquemia e reperfusão', status: pending}
+- id: HEX-A034-333
+  concept: 'Edema agudo de pulmão: pressão hidrostática e inundação alveolar'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A034-334
+  concept: 'Choque séptico: vasoplegia, microcirculação e lactato'
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde12.html}
+  - {arm: perfunde, module: perfunde13.html}
+  - {arm: perfunde, module: perfunde20.html}
+  - {arm: perfunde, module: perfunde21.html}
+- id: HEX-A034-335
+  concept: 'Anafilaxia: mastócitos, vasodilatação, edema e broncoespasmo'
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde22.html}
+- id: HEX-A034-336
+  concept: 'Estado de mal asmático: aprisionamento aéreo e fadiga'
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-A034-337
+  concept: 'Tromboembolismo pulmonar maciço: VD e choque'
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- id: HEX-A034-338
+  concept: 'Hipercalemia grave: membrana, ECG e estabilização'
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra11.html}
+- {id: HEX-A034-339, concept: 'Hipoglicemia grave: neuroglicopenia e contrarregulação', status: pending}
+- {id: HEX-A034-340, concept: 'Via aérea crítica: falha de intubação e oxigenação', status: pending}
+- id: HEX-A035-341
+  concept: Noradrenalina avançada
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28b.html}
+- id: HEX-A035-342
+  concept: Adrenalina avançada
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28b.html}
+- id: HEX-A035-343
+  concept: Dobutamina avançada
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28e.html}
+- id: HEX-A035-344
+  concept: Vasopressina avançada
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28c.html}
+- id: HEX-A035-345
+  concept: Midazolam avançado
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A035-346
+  concept: Fentanil avançado
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A035-347
+  concept: Cetamina avançada
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-A035-348, concept: Etomidato avançado, status: pending}
+- id: HEX-A035-349
+  concept: Rocurônio avançado
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-A035-350, concept: Succinilcolina avançada, status: pending}
+- id: HEX-A036-351
+  concept: Néfron integrado e autorregulação
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra1.html}
+  - {arm: filtra, module: filtra2.html}
+  - {arm: filtra, module: filtra3.html}
+- id: HEX-A036-352
+  concept: Taxa de filtração glomerular
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra3.html}
+- id: HEX-A036-353
+  concept: Lesão renal aguda
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra16.html}
+- id: HEX-A036-354
+  concept: Hipercalemia
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra11.html}
+- {id: HEX-A036-355, concept: Distúrbios do sódio, status: pending}
+- {id: HEX-A036-356, concept: Acidose metabólica renal, status: pending}
+- id: HEX-A036-357
+  concept: Hemodiálise
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra22.html}
+- id: HEX-A036-358
+  concept: Diálise peritoneal
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra30.html}
+- id: HEX-A036-359
+  concept: Anticoagulação na terapia renal substitutiva
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra29.html}
+- {id: HEX-A036-360, concept: Transplante renal, status: pending}
+- id: HEX-A037-361
+  concept: Neurônio integrado e vias axonais
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-A037-362, concept: Sinapse excitatória e inibitória, status: pending}
+- {id: HEX-A037-363, concept: Potencial de ação e canais iônicos, status: pending}
+- id: HEX-A037-364
+  concept: Tronco encefálico e consciência
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-A037-365, concept: Cerebelo e coordenação motora, status: pending}
+- {id: HEX-A037-366, concept: Hemisférios e localização funcional, status: pending}
+- {id: HEX-A037-367, concept: AVC isquêmico — núcleo e penumbra, status: pending}
+- {id: HEX-A037-368, concept: Epilepsia — foco e propagação, status: pending}
+- id: HEX-A037-369
+  concept: Pressão intracraniana e Monro-Kellie
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A037-370
+  concept: Síndromes de herniação encefálica
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-A038-371
+  concept: Sistema de condução cardíaca
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-A038-372, concept: Potencial de ação cardíaco, status: pending}
+- {id: HEX-A038-373, concept: Ciclo cardíaco integrado, status: pending}
+- {id: HEX-A038-374, concept: Débito cardíaco e determinantes, status: pending}
+- id: HEX-A038-375
+  concept: Insuficiência cardíaca
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-A038-376, concept: 'Arritmias: classificação', status: pending}
+- {id: HEX-A038-377, concept: Infarto agudo do miocárdio, status: pending}
+- id: HEX-A038-378
+  concept: Choque cardiogênico
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde16.html}
+- {id: HEX-A038-379, concept: 'Ecocardiograma: janelas básicas', status: pending}
+- {id: HEX-A038-380, concept: 'Ecocardiograma: parâmetros', status: pending}
+- id: HEX-A039-381
+  concept: Janelas acústicas do ultrassom
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-382
+  concept: Doppler colorido
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-383
+  concept: Doppler espectral
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-384
+  concept: Padrão A-lines
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-385
+  concept: Padrão B-lines
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-386
+  concept: Pneumotórax no ultrassom
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- id: HEX-A039-387
+  concept: Derrame pleural no ultrassom
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-388
+  concept: Consolidação pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-389
+  concept: Diafragma em M-mode
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A039-390
+  concept: Setor, foco e profundidade
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-391
+  concept: Sinalização celular e segundos mensageiros
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-392
+  concept: Arquitetura tecidual e matriz extracelular
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-393
+  concept: Microcirculação e troca endotelial
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde12.html}
+- id: HEX-A040-394
+  concept: Lesão nervosa e regeneração periférica
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-395
+  concept: Inflamação aguda e crônica
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-396
+  concept: Cicatrização e remodelamento
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-397
+  concept: Integração da imunidade inata e adaptativa
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-398
+  concept: Interação hospedeiro–patógeno
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-399
+  concept: Escalas clínicas e incerteza de medida
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-A040-400
+  concept: Homeostase integrada dos sistemas
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X041-401
+  concept: Anamnese clínica estruturada
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X041-402, concept: Exame físico geral sistemático, status: pending}
+- {id: HEX-X041-403, concept: 'Dor torácica: abordagem diagnóstica', status: pending}
+- id: HEX-X041-404
+  concept: 'Dispneia: abordagem diagnóstica'
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X041-405, concept: 'Febre: abordagem diagnóstica', status: pending}
+- {id: HEX-X041-406, concept: 'Abdome agudo: abordagem diagnóstica', status: pending}
+- id: HEX-X041-407
+  concept: 'Choque: abordagem clínica'
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-X041-408, concept: 'Desmaio (síncope): abordagem', status: pending}
+- {id: HEX-X041-409, concept: 'Cefaleia aguda: abordagem', status: pending}
+- {id: HEX-X041-410, concept: 'Distúrbios hidroeletrolíticos: abordagem prática', status: pending}
+- id: HEX-X042-411
+  concept: Insuficiência respiratória aguda
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X042-412
+  concept: Asma aguda
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X042-413
+  concept: Exacerbação de DPOC
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-X042-414
+  concept: Pneumonia adquirida na comunidade
+  arm_hints: [respira]
+  status: pending
+- id: HEX-X042-415
+  concept: Sepse
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde21.html}
+- id: HEX-X042-416
+  concept: Anafilaxia
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde22.html}
+- {id: HEX-X042-417, concept: Dor abdominal aguda, status: pending}
+- {id: HEX-X042-418, concept: Sangramento gastrointestinal, status: pending}
+- {id: HEX-X042-419, concept: Fratura de membro, status: pending}
+- {id: HEX-X042-420, concept: Intoxicação exógena, status: pending}
+- {id: HEX-X043-421, concept: IAM com supra de ST, status: pending}
+- id: HEX-X043-422
+  concept: Insuficiência cardíaca aguda descompensada
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X043-423, concept: Crise hipertensiva, status: pending}
+- {id: HEX-X043-424, concept: Emergências diabéticas, status: pending}
+- id: HEX-X043-425
+  concept: TVP e embolia pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X043-426
+  concept: Asfixia e parada cardiorrespiratória
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-X043-427, concept: AVC isquêmico agudo, status: pending}
+- {id: HEX-X043-428, concept: Meningite aguda, status: pending}
+- {id: HEX-X043-429, concept: Abdome agudo inflamatório, status: pending}
+- id: HEX-X043-430
+  concept: 'UTI: pacote de medidas essenciais'
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-X044-431
+  concept: 'Inspiração aplicada: avaliação do esforço'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X044-432
+  concept: 'Expiração aplicada: obstrução e aprisionamento'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X044-433
+  concept: 'Pressão pleural aplicada: esforço e interação cardiopulmonar'
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila19.html}
+- id: HEX-X044-434
+  concept: 'Pressão alveolar aplicada: entrada e saída de ar'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X044-435
+  concept: 'Pressão transpulmonar aplicada: recrutamento e sobredistensão'
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-X044-436
+  concept: 'Elastância aplicada: pulmão rígido versus complacente'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X044-437
+  concept: 'Complacência aplicada: cálculo e interpretação'
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-X044-438
+  concept: 'Resistência aplicada: causas de pressão de pico elevada'
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-X044-439
+  concept: 'Trabalho respiratório aplicado: fadiga iminente'
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-X044-440
+  concept: 'Histerese aplicada: recrutamento e titulação de PEEP'
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-X045-441
+  concept: Oferta de oxigênio à beira-leito
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X045-442, concept: Extração de oxigênio e ScvO2, status: pending}
+- id: HEX-X045-443
+  concept: Princípio de Fick aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X045-444
+  concept: Equação do gás alveolar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X045-445
+  concept: Desequilíbrio ventilação perfusão aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X045-446
+  concept: Shunt e resposta ao oxigênio
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp3-interativo.html}
+- id: HEX-X045-447
+  concept: Espaço morto e capnografia
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp3-interativo.html}
+- id: HEX-X045-448
+  concept: Curva da oxiemoglobina aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X045-449
+  concept: Ventilação alveolar e PaCO2
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X045-450
+  concept: Lactato produção depuração e tendência
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde13.html}
+- id: HEX-X046-451
+  concept: 'Ventilador mecânico: visão funcional'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X046-452
+  concept: Escolha do modo ventilatório
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X046-453
+  concept: Ajustes iniciais do ventilador
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X046-454
+  concept: Monitorização ventilatória
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X046-455
+  concept: Capnografia aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X046-456
+  concept: Oximetria de pulso aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X046-457, concept: Bomba de infusão segura, status: pending}
+- {id: HEX-X046-458, concept: Desfibrilador e cardioversão, status: pending}
+- id: HEX-X046-459
+  concept: Aspiração de secreções
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X046-460
+  concept: Ultrassom à beira-leito
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X047-461
+  concept: Fluxo × tempo aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X047-462
+  concept: Pressão × tempo aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X047-463
+  concept: Volume × tempo aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X047-464
+  concept: Loop pressão–volume aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila4.html}
+- id: HEX-X047-465
+  concept: Loop fluxo–volume aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila4.html}
+- id: HEX-X047-466
+  concept: Pausa inspiratória e plateau
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila3.html}
+- id: HEX-X047-467
+  concept: Auto-PEEP aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-X047-468
+  concept: 'Trigger: esforço do paciente'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X047-469
+  concept: Ciclagem aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X047-470
+  concept: Driving pressure aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X048-471
+  concept: VCV aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila5.html}
+- id: HEX-X048-472
+  concept: PCV aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila6.html}
+- id: HEX-X048-473
+  concept: PSV aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-X048-474
+  concept: SIMV aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-X048-475
+  concept: PRVC aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila7.html}
+- id: HEX-X048-476
+  concept: APRV aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila22.html}
+- id: HEX-X048-477
+  concept: CPAP aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-X048-478
+  concept: Ventilação bilevel aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X048-479
+  concept: HFOV aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X048-480
+  concept: VNI aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp8-interativo.html}
+- id: HEX-X049-481
+  concept: Disparo ineficaz aplicado
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-X049-482
+  concept: Duplo disparo aplicado
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X049-483
+  concept: Reverse trigger aplicado
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X049-484
+  concept: Auto-trigger aplicado
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X049-485
+  concept: Fome de fluxo aplicada
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X049-486
+  concept: Ciclagem precoce aplicada
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X049-487
+  concept: Ciclagem tardia aplicada
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X049-488
+  concept: Breath stacking aplicado
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X049-489
+  concept: Auto-PEEP dinâmica aplicada
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-X049-490
+  concept: Mapa aplicado de correção das assincronias
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-X050-491
+  concept: Padrão obstrutivo versus restritivo
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X050-492
+  concept: SDRA aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila17.html}
+- id: HEX-X050-493
+  concept: Pneumotórax hipertensivo
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- id: HEX-X050-494
+  concept: Derrame pleural aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X050-495
+  concept: Tromboembolismo pulmonar aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- id: HEX-X050-496
+  concept: Edema agudo cardiogênico
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X050-497
+  concept: Bronquiectasias em exacerbação
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X050-498
+  concept: Doença intersticial em exacerbação
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila27.html}
+- id: HEX-X050-499
+  concept: Pneumonia grave aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X050-500
+  concept: Hipertensão pulmonar descompensada
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X051-501, concept: Mallampati aplicado, status: pending}
+- {id: HEX-X051-502, concept: Cormack-Lehane aplicado, status: pending}
+- {id: HEX-X051-503, concept: BURP aplicado, status: pending}
+- {id: HEX-X051-504, concept: Posição em rampa aplicada, status: pending}
+- id: HEX-X051-505
+  concept: Cuff do tubo aplicado
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila2.html}
+- {id: HEX-X051-506, concept: Videolaringoscopia aplicada, status: pending}
+- {id: HEX-X051-507, concept: Bougie aplicado, status: pending}
+- {id: HEX-X051-508, concept: Máscara laríngea aplicada, status: pending}
+- {id: HEX-X051-509, concept: Cricotireoidostomia aplicada, status: pending}
+- {id: HEX-X051-510, concept: Sequência rápida aplicada, status: pending}
+- id: HEX-X052-511
+  concept: Interpretação sistemática aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X052-512, concept: Distúrbios ácido-base primários aplicados, status: pending}
+- {id: HEX-X052-513, concept: Compensações esperadas aplicadas, status: pending}
+- id: HEX-X052-514
+  concept: Fórmula de Winter aplicada
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp4-interativo.html}
+- id: HEX-X052-515
+  concept: Ânion gap aplicado
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp4-interativo.html}
+- {id: HEX-X052-516, concept: Delta gap aplicado, status: pending}
+- id: HEX-X052-517
+  concept: Gradiente alvéolo-arterial aplicado
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X052-518
+  concept: Relação PaO2/FiO2 aplicada
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X052-519
+  concept: Conteúdo arterial e oferta de O2 aplicados
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-X052-520
+  concept: Lactato e depuração aplicados
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde13.html}
+- id: HEX-X053-521
+  concept: Pressão arterial média aplicada
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-X053-522, concept: Pressão de pulso aplicada, status: pending}
+- {id: HEX-X053-523, concept: Duplo produto aplicado, status: pending}
+- id: HEX-X053-524
+  concept: Índice cardíaco aplicado
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-X053-525, concept: Resistência vascular sistêmica aplicada, status: pending}
+- id: HEX-X053-526
+  concept: Pressão venosa central aplicada
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-X053-527
+  concept: Variação da pressão de pulso aplicada
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde10.html}
+- id: HEX-X053-528
+  concept: Variação do volume sistólico aplicada
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-X053-529
+  concept: Relação PEEP/PAM aplicada
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-X053-530
+  concept: Lactato hemodinâmico aplicado
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde13.html}
+- {id: HEX-X054-531, concept: Avaliação inicial do paciente em emergência, status: pending}
+- id: HEX-X054-532
+  concept: ABCDE do trauma aplicado
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-X054-533, concept: Escala de Glasgow aplicada, status: pending}
+- {id: HEX-X054-534, concept: 'Choque: classificação aplicada', status: pending}
+- {id: HEX-X054-535, concept: 'Choque: metas de ressuscitação aplicadas', status: pending}
+- {id: HEX-X054-536, concept: Acesso venoso e intraósseo aplicados, status: pending}
+- id: HEX-X054-537
+  concept: 'Intubação: sequência aplicada'
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-X054-538, concept: 'Desfibrilação: algoritmo aplicado', status: pending}
+- id: HEX-X054-539
+  concept: Analgesia e sedação aplicadas
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila10.html}
+- {id: HEX-X054-540, concept: Transferência segura aplicada, status: pending}
+- {id: HEX-X055-541, concept: 'Antibiótico: escolha empírica aplicada', status: pending}
+- {id: HEX-X055-542, concept: 'Antibiótico: ajuste por função renal aplicado', status: pending}
+- {id: HEX-X055-543, concept: 'Anticoagulação: indicação e escolha aplicadas', status: pending}
+- {id: HEX-X055-544, concept: 'Insulinoterapia: esquema basal-bolus aplicado', status: pending}
+- {id: HEX-X055-545, concept: Analgesia multimodal aplicada, status: pending}
+- id: HEX-X055-546
+  concept: 'Fluidoterapia: tipos e indicações aplicadas'
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra0.html}
+- {id: HEX-X055-547, concept: 'Vasopressores: uso e titulação aplicados', status: pending}
+- {id: HEX-X055-548, concept: 'Corticoterapia: indicações e esquemas aplicados', status: pending}
+- id: HEX-X055-549
+  concept: 'Broncodilatadores: escolha e técnica aplicadas'
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-X055-550, concept: Transfusão de hemocomponentes indicada e monitorada, status: pending}
+- id: HEX-X056-551
+  concept: 'Lesão renal aguda: abordagem aplicada'
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra16.html}
+- id: HEX-X056-552
+  concept: 'Hipercalemia: manejo aplicado'
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra11.html}
+- id: HEX-X056-553
+  concept: 'Hiponatremia: correção segura aplicada'
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra10.html}
+- id: HEX-X056-554
+  concept: 'Acidose metabólica: abordagem aplicada'
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X056-555
+  concept: Indicações de diálise urgente aplicadas
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra35.html}
+- id: HEX-X056-556
+  concept: 'Hemodiálise: prescrição inicial aplicada'
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra22.html}
+- id: HEX-X056-557
+  concept: 'Diálise peritoneal: ciclo aplicado'
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra30.html}
+- {id: HEX-X056-558, concept: Ajuste de fármacos na DRC aplicado, status: pending}
+- {id: HEX-X056-559, concept: Balanço hídrico e diurese aplicados, status: pending}
+- id: HEX-X056-560
+  concept: Síndrome cardiorrenal aplicada
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra37.html}
+- {id: HEX-X057-561, concept: A Banana no Mar, status: pending}
+- {id: HEX-X057-562, concept: A Cidade da Perfusão, status: pending}
+- id: HEX-X057-563
+  concept: A Represa e a Tempestade
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-X057-564, concept: O Cabo de Guerra da Água, status: pending}
+- id: HEX-X057-565
+  concept: O Ônibus da Hemoglobina
+  arm_hints: [respira]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp2-interativo.html}
+- id: HEX-X057-566
+  concept: O Elevador da Ventilação
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-X057-567
+  concept: O Bairro dos Alvéolos
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-X057-568
+  concept: A Cidade do Choque Séptico
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde21.html}
+- id: HEX-X057-569
+  concept: O Porto da Difusão
+  arm_hints: [respira]
+  status: pending
+- id: HEX-X057-570
+  concept: A Rodovia da Microcirculação
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde12.html}
+- {id: HEX-X058-571, concept: A Cidade e a Ponte Entupida, status: pending}
+- id: HEX-X058-572
+  concept: A Barragem Rompida Dentro da Cidade
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde15.html}
+- {id: HEX-X058-573, concept: O Painel Elétrico Travado, status: pending}
+- {id: HEX-X058-574, concept: A Muralha Invadida, status: pending}
+- id: HEX-X058-575
+  concept: O Prédio que Não Expande
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila20.html}
+- {id: HEX-X058-576, concept: A Central de Comando em Pane, status: pending}
+- {id: HEX-X058-577, concept: O Aeroporto sem Torre, status: pending}
+- {id: HEX-X058-578, concept: A Estrada que Perde a Fiação, status: pending}
+- {id: HEX-X058-579, concept: O Correio sem Caixas Postais, status: pending}
+- {id: HEX-X058-580, concept: O Detector de Fumaça, status: pending}
+- {id: HEX-X059-581, concept: A Rodovia Coronariana Fechada, status: pending}
+- id: HEX-X059-582
+  concept: A Ponte do Ventrículo Direito
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde17.html}
+- id: HEX-X059-583
+  concept: A Usina que Perdeu a Bomba
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde16.html}
+- {id: HEX-X059-584, concept: A Tempestade no Ritmo, status: pending}
+- {id: HEX-X059-585, concept: A Cidade em Câmara Lenta, status: pending}
+- {id: HEX-X059-586, concept: A Autoestrada Rasgada, status: pending}
+- id: HEX-X059-587
+  concept: O Coração na Caixa Apertada
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- {id: HEX-X059-588, concept: O Túnel Pulmonar Bloqueado, status: pending}
+- {id: HEX-X059-589, concept: A Capa de Lixa do Coração, status: pending}
+- {id: HEX-X059-590, concept: A Fábrica de Válvulas Contaminada, status: pending}
+- id: HEX-X060-591
+  concept: A Colmeia em Colapso
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde22.html}
+- {id: HEX-X060-592, concept: A Fornalha sem Termostato, status: pending}
+- id: HEX-X060-593
+  concept: A Fábrica sem Insulina
+  status: pending
+  suggested:
+  - {arm: cad, module: app/index.html}
+- id: HEX-X060-594
+  concept: O Deserto Hiperosmolar
+  status: pending
+  suggested:
+  - {arm: cad, module: app/index.html}
+- {id: HEX-X060-595, concept: O Cofre da Hipoglicemia, status: pending}
+- {id: HEX-X060-596, concept: A Estação Hepática em Pane, status: pending}
+- {id: HEX-X060-597, concept: O Intestino sem Estrada, status: pending}
+- {id: HEX-X060-598, concept: O Edifício Abdominal sem Espaço, status: pending}
+- {id: HEX-X060-599, concept: O Sangue sem Freio, status: pending}
+- {id: HEX-X060-600, concept: A Sala de Crise, status: pending}
+- {id: HEX-G001-001, concept: Paleta oficial, status: pending}
+- {id: HEX-G001-002, concept: Tipografia, status: pending}
+- {id: HEX-G001-003, concept: Biblioteca de ícones, status: pending}
+- id: HEX-G001-004
+  concept: Corpo humano masculino
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G001-005
+  concept: Corpo humano feminino
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G001-006
+  concept: Corpo infantil
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-G001-007, concept: Grid editorial, status: pending}
+- {id: HEX-G001-008, concept: Sistema de setas, status: pending}
+- {id: HEX-G001-009, concept: Sistema de cores, status: pending}
+- {id: HEX-G001-010, concept: Templates, status: pending}
+- id: HEX-G002-011
+  concept: Traqueia
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-012
+  concept: Brônquios
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-013
+  concept: Bronquíolos
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-014
+  concept: Ácino
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-015
+  concept: Alvéolo
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-016
+  concept: Pleura
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-017
+  concept: Diafragma
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-018
+  concept: Caixa torácica
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-019
+  concept: Intercostais
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G002-020
+  concept: Árvore brônquica
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-021
+  concept: Lobos pulmonares
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-022
+  concept: Segmentos pulmonares
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-023
+  concept: Hilo
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-024
+  concept: Capilares
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-025
+  concept: Pneumócito I
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-026
+  concept: Pneumócito II
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-027
+  concept: Surfactante
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp5-interativo.html}
+- id: HEX-G003-028
+  concept: Membrana alvéolo-capilar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-029
+  concept: Linfáticos
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G003-030
+  concept: Circulação pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-031
+  concept: Inspiração
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-032
+  concept: Expiração
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-033
+  concept: Pressão pleural
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-034
+  concept: Pressão alveolar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-035
+  concept: Pressão transpulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-036
+  concept: Elastância
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-037
+  concept: Complacência
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-G004-038
+  concept: Resistência
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G004-039
+  concept: Trabalho respiratório
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp1-interativo.html}
+- id: HEX-G004-040
+  concept: Histerese
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G005-041
+  concept: Ventilação
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G005-042
+  concept: Perfusão
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G005-043
+  concept: Relação V/Q
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp3-interativo.html}
+- id: HEX-G005-044
+  concept: Shunt
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp3-interativo.html}
+- id: HEX-G005-045
+  concept: Espaço morto
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp3-interativo.html}
+- id: HEX-G005-046
+  concept: Difusão
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G005-047
+  concept: Transporte de O₂
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G005-048
+  concept: Transporte de CO₂
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G005-049
+  concept: Curva da hemoglobina
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp2-interativo.html}
+- id: HEX-G005-050
+  concept: Efeito Bohr
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp2-interativo.html}
+- id: HEX-G006-051
+  concept: Ventilador
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G006-052
+  concept: Circuito
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G006-053
+  concept: Tubo orotraqueal
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G006-054
+  concept: Traqueostomia
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila13.html}
+- id: HEX-G006-055
+  concept: Máscara facial
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G006-056
+  concept: Máscara total-face
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G006-057
+  concept: Cânula nasal
+  arm_hints: [respira]
+  status: pending
+- id: HEX-G006-058
+  concept: HFNC
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G006-059
+  concept: HME
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G006-060
+  concept: Umidificador
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G007-061
+  concept: Fluxo × Tempo
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G007-062
+  concept: Pressão × Tempo
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G007-063
+  concept: Volume × Tempo
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G007-064
+  concept: Loop Pressão × Volume
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila4.html}
+- id: HEX-G007-065
+  concept: Loop Fluxo × Volume
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila4.html}
+- id: HEX-G007-066
+  concept: Plateau
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila3.html}
+- id: HEX-G007-067
+  concept: Auto-PEEP
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-G007-068
+  concept: Trigger
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G007-069
+  concept: Ciclagem
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G007-070
+  concept: Driving Pressure
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G008-071
+  concept: VCV
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila5.html}
+- id: HEX-G008-072
+  concept: PCV
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila6.html}
+- id: HEX-G008-073
+  concept: PSV
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-G008-074
+  concept: SIMV
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-G008-075
+  concept: PRVC
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila7.html}
+- id: HEX-G008-076
+  concept: APRV
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila22.html}
+- id: HEX-G008-077
+  concept: CPAP
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila8.html}
+- id: HEX-G008-078
+  concept: BIPAP
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G008-079
+  concept: HFOV
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G008-080
+  concept: VNI
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp8-interativo.html}
+- id: HEX-G009-081
+  concept: Auto-trigger
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-G009-082
+  concept: Double Trigger
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-G009-083
+  concept: Reverse Trigger
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-G009-084
+  concept: Ineffective Trigger
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G009-085
+  concept: Flow Starvation
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G009-086
+  concept: Ciclagem precoce
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-G009-087
+  concept: Ciclagem tardia
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-G009-088
+  concept: Breath Stacking
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila9.html}
+- id: HEX-G009-089
+  concept: Auto-PEEP dinâmica
+  arm_hints: [ventila, respira]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-G009-090
+  concept: Soluções
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G010-091
+  concept: SDRA
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila17.html}
+- id: HEX-G010-092
+  concept: DPOC
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila18.html}
+- id: HEX-G010-093
+  concept: Asma
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G010-094
+  concept: Atelectasia
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp5-interativo.html}
+- id: HEX-G010-095
+  concept: Pneumotórax
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- id: HEX-G010-096
+  concept: Derrame pleural
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G010-097
+  concept: Fibrose pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila27.html}
+- id: HEX-G010-098
+  concept: Enfisema
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G010-099
+  concept: Edema pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G010-100
+  concept: Pneumonia esquemática
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-G011-101, concept: Mallampati, status: pending}
+- {id: HEX-G011-102, concept: Cormack-Lehane, status: pending}
+- {id: HEX-G011-103, concept: BURP, status: pending}
+- {id: HEX-G011-104, concept: Rampa, status: pending}
+- id: HEX-G011-105
+  concept: Cuff
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila2.html}
+- {id: HEX-G011-106, concept: Videolaringoscopia, status: pending}
+- {id: HEX-G011-107, concept: Bougie, status: pending}
+- {id: HEX-G011-108, concept: Máscara laríngea, status: pending}
+- {id: HEX-G011-109, concept: Cricotireoidostomia, status: pending}
+- {id: HEX-G011-110, concept: Sequência rápida, status: pending}
+- {id: HEX-G012-111, concept: pH, status: pending}
+- id: HEX-G012-112
+  concept: PaCO₂
+  arm_hints: [ventila, respira]
+  status: pending
+- id: HEX-G012-113
+  concept: PaO₂
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G012-114
+  concept: HCO₃⁻
+  arm_hints: [respira, ventila]
+  status: pending
+- {id: HEX-G012-115, concept: Excesso de bases, status: pending}
+- id: HEX-G012-116
+  concept: Distúrbios simples
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G012-117
+  concept: Distúrbios mistos
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G012-118
+  concept: Compensações
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G012-119
+  concept: Ânion Gap
+  status: pending
+  suggested:
+  - {arm: respira, module: mvp4-interativo.html}
+- id: HEX-G012-120
+  concept: Lactato
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde13.html}
+- id: HEX-G013-121
+  concept: Pré-carga
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G013-122
+  concept: Pós-carga
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde7.html}
+- id: HEX-G013-123
+  concept: Débito cardíaco
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G013-124
+  concept: Pressão arterial média
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G013-125
+  concept: Retorno venoso
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde4.html}
+- id: HEX-G013-126
+  concept: Curva de Frank-Starling
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde6.html}
+- id: HEX-G013-127
+  concept: Vasoplegia
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde20.html}
+- id: HEX-G013-128
+  concept: Choque
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G013-129
+  concept: Microcirculação
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde12.html}
+- id: HEX-G013-130
+  concept: Oferta de oxigênio
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G014-131
+  concept: PCR
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-G014-132, concept: IAM, status: pending}
+- id: HEX-G014-133
+  concept: EAP
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G014-134
+  concept: Choque séptico
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde21.html}
+- id: HEX-G014-135
+  concept: Anafilaxia
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde22.html}
+- id: HEX-G014-136
+  concept: Estado asmático
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G014-137
+  concept: TEP
+  arm_hints: [respira, ventila]
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- id: HEX-G014-138
+  concept: Hipercalemia
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra11.html}
+- {id: HEX-G014-139, concept: Hipoglicemia, status: pending}
+- id: HEX-G014-140
+  concept: Via aérea difícil
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G015-141
+  concept: Noradrenalina
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28b.html}
+- id: HEX-G015-142
+  concept: Adrenalina
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28b.html}
+- id: HEX-G015-143
+  concept: Dobutamina
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28e.html}
+- id: HEX-G015-144
+  concept: Vasopressina
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde28c.html}
+- id: HEX-G015-145
+  concept: Midazolam
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G015-146
+  concept: Fentanil
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-G015-147, concept: Cetamina, status: pending}
+- {id: HEX-G015-148, concept: Etomidato, status: pending}
+- {id: HEX-G015-149, concept: Rocurônio, status: pending}
+- {id: HEX-G015-150, concept: Succinilcolina, status: pending}
+- id: HEX-G016-151
+  concept: Néfron
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra1.html}
+- id: HEX-G016-152
+  concept: Glomérulo
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra3.html}
+- id: HEX-G016-153
+  concept: Túbulo proximal
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra5.html}
+- id: HEX-G016-154
+  concept: Alça de Henle
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra6.html}
+- {id: HEX-G016-155, concept: Túbulo distal, status: pending}
+- id: HEX-G016-156
+  concept: Ducto coletor
+  status: pending
+  suggested:
+  - {arm: filtra, module: filtra8.html}
+  - {arm: filtra, module: filtra11.html}
+- id: HEX-G016-157
+  concept: Hemodiálise
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra22.html}
+- id: HEX-G016-158
+  concept: Diálise peritoneal
+  status: pending
+  suggested:
+  - {arm: dialisa, module: filtra30.html}
+- {id: HEX-G016-159, concept: Ultrafiltração, status: pending}
+- {id: HEX-G016-160, concept: Distúrbios hidroeletrolíticos, status: pending}
+- {id: HEX-G017-161, concept: Neurônio, status: pending}
+- {id: HEX-G017-162, concept: Sinapse, status: pending}
+- {id: HEX-G017-163, concept: Potencial de ação, status: pending}
+- id: HEX-G017-164
+  concept: Tronco encefálico
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-G017-165, concept: Cerebelo, status: pending}
+- {id: HEX-G017-166, concept: Hemisférios, status: pending}
+- {id: HEX-G017-167, concept: AVC, status: pending}
+- {id: HEX-G017-168, concept: Epilepsia, status: pending}
+- id: HEX-G017-169
+  concept: PIC
+  arm_hints: [ventila]
+  status: pending
+  suggested:
+  - {arm: ventila, module: ventila20.html}
+- {id: HEX-G017-170, concept: Herniações, status: pending}
+- {id: HEX-G018-171, concept: Coracao, status: pending}
+- {id: HEX-G018-172, concept: Sistema de conducao, status: pending}
+- {id: HEX-G018-173, concept: Coronarias, status: pending}
+- {id: HEX-G018-174, concept: Sistole, status: pending}
+- {id: HEX-G018-175, concept: Diastole, status: pending}
+- {id: HEX-G018-176, concept: Valvas, status: pending}
+- {id: HEX-G018-177, concept: Arritmias, status: pending}
+- {id: HEX-G018-178, concept: Insuficiencia cardiaca, status: pending}
+- id: HEX-G018-179
+  concept: Tamponamento
+  status: pending
+  suggested:
+  - {arm: perfunde, module: perfunde19.html}
+- {id: HEX-G018-180, concept: Pericardio, status: pending}
+- {id: HEX-G019-181, concept: Física do ultrassom, status: pending}
+- {id: HEX-G019-182, concept: Sonda linear, status: pending}
+- {id: HEX-G019-183, concept: Sonda convexa, status: pending}
+- id: HEX-G019-184
+  concept: Sonda setorial
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G019-185
+  concept: Artefatos
+  arm_hints: [respira]
+  status: pending
+- {id: HEX-G019-186, concept: FAST, status: pending}
+- id: HEX-G019-187
+  concept: Ultrassom pulmonar
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G019-188
+  concept: Ultrassom cardíaco
+  arm_hints: [ventila]
+  status: pending
+- id: HEX-G019-189
+  concept: Veia cava inferior
+  arm_hints: [ventila]
+  status: pending
+- {id: HEX-G019-190, concept: Punções guiadas, status: pending}
+- id: HEX-G020-191
+  concept: Células
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G020-192
+  concept: Tecidos
+  arm_hints: [respira]
+  status: pending
+- {id: HEX-G020-193, concept: Vasos, status: pending}
+- {id: HEX-G020-194, concept: Nervos, status: pending}
+- id: HEX-G020-195
+  concept: Inflamação
+  arm_hints: [respira]
+  status: pending
+- {id: HEX-G020-196, concept: Cicatrização, status: pending}
+- {id: HEX-G020-197, concept: Imunidade, status: pending}
+- {id: HEX-G020-198, concept: Microrganismos, status: pending}
+- id: HEX-G020-199
+  concept: Escalas visuais
+  arm_hints: [respira, ventila]
+  status: pending
+- id: HEX-G020-200
+  concept: Biblioteca mestre de componentes
+  arm_hints: [respira, ventila]
+  status: pending

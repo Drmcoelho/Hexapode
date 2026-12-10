@@ -10,6 +10,8 @@ python scripts/validate_assets.py                     # portão da biblioteca
 python scripts/validate_assets.py --list DUP_SHAPE    # todas as ocorrências de um código
 python -m unittest discover -s tests                  # testes do próprio portão
 python scripts/check_arm_integration.py --arm-repo ../Respira --arms respira,ventila
+python scripts/normalize_assets.py --check            # asset.yml na forma canônica (--write corrige)
+python scripts/build_integration_plan.py --check      # plano de vínculos atualizado (--write regenera)
 ```
 
 Configuração em um lugar só:
@@ -19,6 +21,9 @@ Configuração em um lugar só:
 | `manifests/asset-schema.yml` | campos, aliases tolerados, status, portões de revisão, o que cada status exige |
 | `manifests/arms.yml` | braços válidos e padrão de nome dos módulos de cada um |
 | `manifests/validation-baseline.json` | catraca: contagem máxima de cada tipo de aviso |
+| `manifests/audiences.yml` | vocabulário de `audiences` e grafias antigas fundidas |
+| `manifests/module-topics.yml` | regras de sugestão de módulo por palavra-chave |
+| `manifests/integration-plan.yml` | GERADO: fila de vínculos pendentes, com sugestão de módulo |
 
 ## Erro × aviso
 
@@ -60,8 +65,12 @@ figura revisada.
 
 ## Vínculo com os braços
 
-`consumers` é **legado**: rótulos livres de disciplina, sem como conferir. O vínculo verificável é
-`integrations`:
+`consumers` foi aposentado (reaparecer é erro). Ele misturava disciplina e braço sem como conferir; virou:
+
+- `audiences`: para quem a figura serve, em vocabulário controlado (`manifests/audiences.yml`);
+- `arm_hints`: nome de braço que estava nos rótulos (hoje só Respira/Ventila) — pista, não vínculo.
+
+O vínculo verificável é `integrations`:
 
 ```yaml
 status: integrated
@@ -81,3 +90,17 @@ Respira, Choca, Filtra e CAD a cada push. Hoje há 0 vínculos, então o job pas
 quando a primeira figura for integrada.
 
 Filtra e Dialisa moram no mesmo repo: `filtra0–18` é Filtra, `filtra19–39` é Dialisa.
+
+## Fila de integração
+
+Nenhuma das 600 figuras aparece hoje em módulo algum, então não há vínculo a declarar. O que existe é a fila
+`manifests/integration-plan.yml`, gerada a partir do metadado: para cada ativo, `arm_hints` e, quando uma regra
+de `manifests/module-topics.yml` casa com o conceito, uma sugestão `{arm, module}`. Sugestão é palavra-chave,
+não decisão editorial: o caminho de uma figura até o braço é
+
+```text
+sugestão (plano) → humano confirma módulo e Fig. N → portões de revisão → status integrated
+  → integrations no asset.yml + data-hex/"Fig. N" no módulo → CI confere os dois lados → plano vira linked
+```
+
+O job de braço também falha se uma sugestão apontar para módulo que não existe mais no repositório (renomeação).

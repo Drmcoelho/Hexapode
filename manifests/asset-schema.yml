@@ -15,6 +15,12 @@ required: [id, concept, status]
 # Campos esperados. Ausência = aviso (ratchet pela baseline).
 expected: [cycle, layer, prompt, alt, overlay, review_gates]
 
+# Forma canônica gravada por scripts/normalize_assets.py (o CI roda --check):
+#   id, concept, cycle, layer, status, origin, theme, prompt, alt, overlay,
+#   audiences, arm_hints, exports_pending, review_gates, integrations
+# audiences → vocabulário de manifests/audiences.yml
+# arm_hints → ids de manifests/arms.yml (pista, não vínculo)
+
 # Nomes divergentes encontrados no acervo → nome canônico.
 # O validador aceita o alias (não quebra), mas avisa (META_ALIAS).
 aliases:
@@ -45,10 +51,11 @@ status_gates:
 # Arquivos de exportação exigidos para aprovação (relativos à pasta do ativo).
 exports_required_for_approval: [base-art.png, thumbnail.webp]
 
-# `consumers` é legado: rótulos livres de disciplina, NÃO vínculo verificável.
+# `consumers` foi substituído por `audiences` + `arm_hints` (erro se reaparecer).
 # O vínculo verificável é `integrations`, contra manifests/arms.yml:
 #   integrations:
 #     - {arm: ventila, module: ventila17.html, fig: 3}
+# A fila do que falta vincular está em manifests/integration-plan.yml (gerado).
 deprecated: [consumers]
 
 # SVG abaixo deste tamanho é sinalizado como provável esboço (SVG_STUB).

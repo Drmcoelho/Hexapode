@@ -118,6 +118,15 @@ def main(argv=None):
         elif (arm, rel, hid) not in used_keys:
             errors.append(("HEX_NOT_USED", f"{hid}: declarado em {arm}/{rel} Fig. {fig}, mas o módulo não exibe data-hex=\"{hid}\""))
 
+    plan_path = os.path.join(a.root, "manifests/integration-plan.yml")
+    if os.path.exists(plan_path):
+        with open(plan_path, encoding="utf-8") as fh:
+            plan = yaml.safe_load(fh) or {}
+        for e in plan.get("assets") or []:
+            for s in e.get("suggested") or []:
+                if s.get("arm") in arm_ids and s.get("module") not in modules:
+                    errors.append(("PLAN_MODULE_MISSING", f"{e.get('id')}: sugestão {s['arm']}/{s['module']} não existe no repo"))
+
     print(f"Hexápode ↔ {','.join(arm_ids)}: {len(modules)} módulos, {len(uses)} usos no braço, {len(declared)} vínculos declarados")
     for code, msg in errors:
         print(f"ERRO    {code:20} {msg}")
