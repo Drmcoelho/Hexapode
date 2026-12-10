@@ -1,9 +1,13 @@
 id: HEX-G010-099
 concept: Edema pulmonar
+cycle: G010
+layer: canonical
 status: generated
-prompt: "Pulmões vetoriais com líquido intersticial e preenchimento alveolar."
-alt: "Pulmões esquemáticos com áreas azuladas representando edema intersticial e alveolar."
-overlay: ["pressão hidrostática", "interstício", "alvéolo inundado"]
-consumers: [Respira, Ventila, Cardio, Emergencias, Medicina_Interna]
-files: {source: base-art.svg, png: pending, thumbnail: pending}
-review_gates: [visual_consistency, clinical_accuracy, didactic_function, accessibility, responsive_legibility, metadata_completeness]
+prompt: Pulmões vetoriais com líquido intersticial e preenchimento alveolar.
+alt: Pulmões esquemáticos com áreas azuladas representando edema intersticial e alveolar.
+overlay:
+  labels: [pressão hidrostática, interstício, alvéolo inundado]
+audiences: [Cardiologia, Emergências, Medicina Interna]
+arm_hints: [respira, ventila]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

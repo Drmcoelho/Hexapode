@@ -1,12 +1,15 @@
 id: HEX-G007-068
+concept: Trigger
 cycle: G007
 layer: canonical
-concept: Trigger
 status: generated
-source: {type: original_vector, file: base-art.svg}
-prompt: "Prancha vetorial Hexápode sobre trigger ventilatório, com deflexão inicial do esforço do paciente, início do ciclo, fundo marfim e overlay editável."
-alt_text: "Curva esquemática com deflexão inicial do esforço do paciente e início do ciclo ventilatório."
-overlay: {embedded: true, editable: true, elements: [title, asset_id, curve, effort_marker, labels, note]}
-consumers: [Ventila, Respira, Fisiologia, Emergencias, Educacao]
-review: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: complete}
+prompt: Prancha vetorial Hexápode sobre trigger ventilatório, com deflexão inicial do esforço do paciente, início do ciclo, fundo marfim e overlay editável.
+alt: Curva esquemática com deflexão inicial do esforço do paciente e início do ciclo ventilatório.
+overlay:
+  embedded: true
+  editable: true
+  elements: [title, asset_id, curve, effort_marker, labels, note]
+audiences: [Fisiologia, Emergências, Educação]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: complete}

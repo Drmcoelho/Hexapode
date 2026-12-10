@@ -3,10 +3,13 @@ concept: VNI avançada
 cycle: A028
 layer: advanced
 status: generated
-canonical_origin: HEX-G008-80
+origin: [HEX-G008-080]
 prompt: Prancha médica didática sobre VNI, interface, vedação, sincronia, monitorização e critérios de falha.
 alt: Curvas de suporte não invasivo e quadro de critérios clínicos de sucesso ou falha.
-overlay: {title: VNI avançada, labels: [interface, vedação, sincronia, critérios de falha]}
-consumers: [Respira, Ventila, Emergências, Sono, Pediatria]
+overlay:
+  title: VNI avançada
+  labels: [interface, vedação, sincronia, critérios de falha]
+audiences: [Emergências, Sono, Pediatria]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

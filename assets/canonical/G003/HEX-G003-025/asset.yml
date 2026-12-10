@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Corte microscópico esquemático de pneumócito tipo I revestindo a superfície alveolar e participando da barreira de difusão.
 alt: Pneumócito tipo I achatado revestindo o alvéolo e compondo a barreira alvéolo-capilar.
-overlay: {embedded_in: base-art.svg, labels: [Pneumócito tipo I, Núcleo achatado, Barreira fina]}
-consumers: [Respira, Ventila, Pneumologia, Histologia, Patologia]
+overlay:
+  embedded: true
+  labels: [Pneumócito tipo I, Núcleo achatado, Barreira fina]
+audiences: [Pneumologia, Histologia, Patologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

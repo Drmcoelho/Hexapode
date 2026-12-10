@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode sobre túbulo distal e ajuste fino de sódio, cálcio, potássio e hidrogênio.
 alt: Segmento tubular distal com setas de transporte de NaCl, Ca2+, K+ e H+.
-overlay: {title: Túbulo distal, subtitle: Ajuste fino do filtrado}
-consumers: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
+overlay:
+  title: Túbulo distal
+  subtitle: Ajuste fino do filtrado
+audiences: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

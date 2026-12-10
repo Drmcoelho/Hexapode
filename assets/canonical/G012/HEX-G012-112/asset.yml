@@ -3,10 +3,11 @@ concept: PaCO₂
 cycle: G012
 layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded-svg
-prompt: "Prancha editorial Hexápode mostrando PaCO2 como variável ventilatória e sua relação inversa com ventilação alveolar."
-alt: "Curva inversa relaciona ventilação alveolar e PaCO2, com interpretação de hipoventilação e hiperventilação."
-consumers: [Ventila, Respira, Emergências, Terapia Intensiva, Nefrologia, Pediatria, Educação]
-review: {visual_consistency: pending, clinical_accuracy: pending, accessibility: present, responsive_legibility: pending}
+prompt: Prancha editorial Hexápode mostrando PaCO2 como variável ventilatória e sua relação inversa com ventilação alveolar.
+alt: Curva inversa relaciona ventilação alveolar e PaCO2, com interpretação de hipoventilação e hiperventilação.
+overlay:
+  embedded: true
+audiences: [Emergências, Terapia Intensiva, Nefrologia, Pediatria, Educação]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: ready, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre arterias coronarias e territorios miocardicos.
 alt: Coracao esquematico com ramos coronarios epicardicos.
-overlay: {title: Coronarias, labels: [RCA, LAD, CX, fluxo diastolico]}
-consumers: [Cardio, Emergencias, Fisiologia, Educacao]
+overlay:
+  title: Coronarias
+  labels: [RCA, LAD, CX, fluxo diastolico]
+audiences: [Cardiologia, Emergências, Fisiologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

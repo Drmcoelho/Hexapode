@@ -1,1 +1,14 @@
-{"id":"HEX-X057-568","concept":"A Cidade do Choque Séptico","cycle":"X057","layer":"applied","status":"generated","prompt":"Cidade inundada por esgoto contaminado; antibiótico e controle do foco tratam a origem, fluidos reabastecem quando responsivos, noradrenalina pressuriza a rede e suporte protege órgãos.","alt":"Cidade séptica inundada por esgoto, com equipes tratando foco, volume, pressão e suporte de órgãos.","overlay":{"title":"A Cidade do Choque Séptico","labels":["foco","antibiótico","fluidos","noradrenalina","suporte"]},"consumers":["Emergências","UTI","Infectologia","Ventila"],"source":"base-art.svg","exports_pending":["base-art.png","thumbnail.webp"]}
+id: HEX-X057-568
+concept: A Cidade do Choque Séptico
+cycle: X057
+layer: applied
+status: generated
+prompt: Cidade inundada por esgoto contaminado; antibiótico e controle do foco tratam a origem, fluidos reabastecem quando responsivos, noradrenalina pressuriza a rede e suporte protege órgãos.
+alt: Cidade séptica inundada por esgoto, com equipes tratando foco, volume, pressão e suporte de órgãos.
+overlay:
+  title: A Cidade do Choque Séptico
+  labels: [foco, antibiótico, fluidos, noradrenalina, suporte]
+audiences: [Emergências, UTI, Infectologia]
+arm_hints: [ventila]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

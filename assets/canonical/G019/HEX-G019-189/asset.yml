@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode sobre diâmetro e variação respiratória da veia cava inferior.
 alt: Veia cava inferior com diâmetros máximo e mínimo e fatores contextuais de interpretação.
-overlay: {title: Veia cava inferior, labels: [diâmetro máximo, diâmetro mínimo, variação respiratória, contexto]}
-consumers: [USG, Cardio, Emergências, Nefrologia, Ventila]
+overlay:
+  title: Veia cava inferior
+  labels: [diâmetro máximo, diâmetro mínimo, variação respiratória, contexto]
+audiences: [Ultrassom, Cardiologia, Emergências, Nefrologia]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

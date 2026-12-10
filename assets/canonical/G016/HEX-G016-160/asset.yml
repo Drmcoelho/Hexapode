@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode com mapa integrado de água, sódio, potássio, cálcio, magnésio e osmolaridade.
 alt: Rede visual relacionando água aos principais eletrólitos e à osmolaridade.
-overlay: {title: Distúrbios hidroeletrolíticos, subtitle: Mapa clínico integrado}
-consumers: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
+overlay:
+  title: Distúrbios hidroeletrolíticos
+  subtitle: Mapa clínico integrado
+audiences: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial dos folhetos pleurais visceral e parietal, espaço pleural virtual e pulmão adjacente.
 alt: Pleura esquemática com folhetos visceral e parietal, espaço pleural e pulmão adjacente.
-overlay: {embedded_in: base-art.svg, labels: [Pleura visceral, Espaço pleural, Pleura parietal, Pulmão]}
-consumers: [Respira, Ventila, Trauma, Emergencia]
+overlay:
+  embedded: true
+  labels: [Pleura visceral, Espaço pleural, Pleura parietal, Pulmão]
+audiences: [Trauma, Emergências]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

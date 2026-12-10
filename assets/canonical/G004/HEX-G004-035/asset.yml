@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Diagrama vetorial do gradiente transpulmonar, definido pela diferença entre pressão alveolar e pleural.
 alt: Diferença entre pressão alveolar e pleural que mantém o pulmão distendido.
-overlay: {embedded_in: base-art.svg, labels: [PL = PAlv − Ppl, Gradiente distensor, Aumenta na inspiração]}
-consumers: [Respira, Ventila, Fisiologia, UTI]
+overlay:
+  embedded: true
+  labels: [PL = PAlv − Ppl, Gradiente distensor, Aumenta na inspiração]
+audiences: [Fisiologia, UTI]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

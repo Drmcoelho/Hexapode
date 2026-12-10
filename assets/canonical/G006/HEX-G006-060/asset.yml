@@ -1,12 +1,13 @@
 id: HEX-G006-060
 concept: Umidificador
+cycle: G006
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando umidificador aquecido com câmara de água, placa aquecedora, circuito e sensores.
-alt: >-
-  Umidificador aquecido esquemático com câmara teal, placa âmbar, circuito inspiratório e sensores.
-consumers: [Ventila, Respira, UTI, Anestesia, Pediatria, Enfermagem]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando umidificador aquecido com câmara de água, placa aquecedora, circuito e sensores.
+alt: Umidificador aquecido esquemático com câmara teal, placa âmbar, circuito inspiratório e sensores.
+overlay:
+  embedded: true
+audiences: [UTI, Anestesia, Pediatria, Enfermagem]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

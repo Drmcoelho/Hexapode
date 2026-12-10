@@ -1,12 +1,13 @@
 id: HEX-G005-042
 concept: Perfusão
+cycle: G005
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando o fluxo sanguíneo pulmonar e sua distribuição aos capilares alveolares.
-alt: >-
-  Trajeto vascular azul com células vermelhas atravessando a rede capilar ao redor de unidades alveolares.
-consumers: [Respira, Ventila, Cardio, Emergencias, Fisiologia]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando o fluxo sanguíneo pulmonar e sua distribuição aos capilares alveolares.
+alt: Trajeto vascular azul com células vermelhas atravessando a rede capilar ao redor de unidades alveolares.
+overlay:
+  embedded: true
+audiences: [Cardiologia, Emergências, Fisiologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

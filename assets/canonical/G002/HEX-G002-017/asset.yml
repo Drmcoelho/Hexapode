@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial das cúpulas diafragmáticas, tendão central e excursão entre inspiração e expiração.
 alt: Diafragma esquemático em inspiração e expiração, com cúpulas e tendão central.
-overlay: {embedded_in: base-art.svg, labels: [Expiração, Inspiração, Tendão central]}
-consumers: [Respira, Ventila, Fisiologia, Ultrassom]
+overlay:
+  embedded: true
+  labels: [Expiração, Inspiração, Tendão central]
+audiences: [Fisiologia, Ultrassom]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -1,12 +1,13 @@
 id: HEX-G006-056
 concept: Máscara total-face
+cycle: G006
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando máscara total-face com ampla área de vedação, fixação lateral e conexão ao circuito.
-alt: >-
-  Máscara total-face esquemática envolvendo toda a face, com almofada teal, quatro tirantes e conexão azul.
-consumers: [Ventila, Respira, Emergencias, UTI, Pediatria]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando máscara total-face com ampla área de vedação, fixação lateral e conexão ao circuito.
+alt: Máscara total-face esquemática envolvendo toda a face, com almofada teal, quatro tirantes e conexão azul.
+overlay:
+  embedded: true
+audiences: [Emergências, UTI, Pediatria]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -1,12 +1,13 @@
 id: HEX-G005-050
 concept: Efeito Bohr
+cycle: G005
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando deslocamentos da curva da hemoglobina por CO₂, pH e temperatura, com ênfase na liberação tecidual de O₂.
-alt: >-
-  Duas curvas sigmoides comparadas; a curva vermelha está deslocada à direita e a teal à esquerda, com notas sobre afinidade e liberação de oxigênio.
-consumers: [Respira, Ventila, Cardio, Emergencias, Fisiologia]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando deslocamentos da curva da hemoglobina por CO₂, pH e temperatura, com ênfase na liberação tecidual de O₂.
+alt: Duas curvas sigmoides comparadas; a curva vermelha está deslocada à direita e a teal à esquerda, com notas sobre afinidade e liberação de oxigênio.
+overlay:
+  embedded: true
+audiences: [Cardiologia, Emergências, Fisiologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

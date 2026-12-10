@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial de bronquíolos com redução progressiva do calibre, musculatura lisa e ausência de cartilagem.
 alt: Bronquíolos esquemáticos com redução progressiva do calibre e ausência de cartilagem.
-overlay: {embedded_in: base-art.svg, labels: [Brônquio pequeno, Bronquíolo, Bronquíolo terminal]}
-consumers: [Respira, Ventila, Pneumologia, Farmacologia]
+overlay:
+  embedded: true
+  labels: [Brônquio pequeno, Bronquíolo, Bronquíolo terminal]
+audiences: [Pneumologia, Farmacologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -1,12 +1,13 @@
 id: HEX-G006-053
 concept: Tubo orotraqueal
+cycle: G006
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando tubo orotraqueal com conector, marcações de profundidade, cuff e balonete piloto.
-alt: >-
-  Tubo orotraqueal curvo com conector proximal, cuff teal, balonete piloto e marcações visuais de profundidade.
-consumers: [Ventila, Emergencias, UTI, Anestesia, Pediatria, Trauma]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando tubo orotraqueal com conector, marcações de profundidade, cuff e balonete piloto.
+alt: Tubo orotraqueal curvo com conector proximal, cuff teal, balonete piloto e marcações visuais de profundidade.
+overlay:
+  embedded: true
+audiences: [Emergências, UTI, Anestesia, Pediatria, Trauma]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Alça pressão-volume vetorial comparando trajetórias inspiratória e expiratória, recrutamento e surfactante.
 alt: Diferença entre as trajetórias inspiratória e expiratória na curva pressão-volume.
-overlay: {embedded_in: base-art.svg, labels: [Alça P–V, Recrutamento, Surfactante]}
-consumers: [Respira, Ventila, Fisiologia, Pneumologia]
+overlay:
+  embedded: true
+  labels: [Alça P–V, Recrutamento, Surfactante]
+audiences: [Fisiologia, Pneumologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

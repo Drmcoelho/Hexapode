@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial integrada da árvore traqueobrônquica até bronquíolos terminais e ácinos.
 alt: Árvore brônquica esquemática da traqueia aos bronquíolos terminais e ácinos.
-overlay: {embedded_in: base-art.svg, labels: [Traqueia, Brônquios principais, Brônquios lobares, Bronquíolos, Ácinos]}
-consumers: [Respira, Ventila, Pneumologia, Anatomia]
+overlay:
+  embedded: true
+  labels: [Traqueia, Brônquios principais, Brônquios lobares, Bronquíolos, Ácinos]
+audiences: [Pneumologia, Anatomia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -1,13 +1,14 @@
 id: HEX-X051-502
+concept: Cormack-Lehane aplicado
 cycle: X051
 layer: applied
-concept: Cormack-Lehane aplicado
 status: generated
-base_art: base-art.svg
-canonical_prompt: Prancha clínica Hexápode sobre visão glótica de Cormack-Lehane.
-alt_text: Laringe esquemática com abertura glótica e referência aos graus de exposição.
-overlay: {title: Cormack-Lehane aplicado, labels: [grau I, grau II, grau III, grau IV]}
-source_links: [G011, A031]
-consumers: [Emergencias, Anestesia, UTI, Educacao]
+origin: [G011, A031]
+prompt: Prancha clínica Hexápode sobre visão glótica de Cormack-Lehane.
+alt: Laringe esquemática com abertura glótica e referência aos graus de exposição.
+overlay:
+  title: Cormack-Lehane aplicado
+  labels: [grau I, grau II, grau III, grau IV]
+audiences: [Emergências, Anestesia, UTI, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: ready, no_duplication: pending}

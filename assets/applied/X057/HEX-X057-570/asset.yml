@@ -1,1 +1,13 @@
-{"id":"HEX-X057-570","concept":"A Rodovia da Microcirculação","cycle":"X057","layer":"applied","status":"generated","prompt":"Oxigênio em rodovias arteriais precisa alcançar ruas capilares; mostrar congestionamento, obstrução, baixo fluxo e falha de extração como mecanismos distintos.","alt":"Rodovia metafórica mostrando que oxigênio precisa alcançar a microcirculação e o tecido final.","overlay":{"title":"A Rodovia da Microcirculação","labels":["oferta","fluxo","microcirculação","extração"]},"consumers":["Hemodinâmica","UTI","Emergências","Fisiologia"],"source":"base-art.svg","exports_pending":["base-art.png","thumbnail.webp"]}
+id: HEX-X057-570
+concept: A Rodovia da Microcirculação
+cycle: X057
+layer: applied
+status: generated
+prompt: Oxigênio em rodovias arteriais precisa alcançar ruas capilares; mostrar congestionamento, obstrução, baixo fluxo e falha de extração como mecanismos distintos.
+alt: Rodovia metafórica mostrando que oxigênio precisa alcançar a microcirculação e o tecido final.
+overlay:
+  title: A Rodovia da Microcirculação
+  labels: [oferta, fluxo, microcirculação, extração]
+audiences: [Hemodinâmica, UTI, Emergências, Fisiologia]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

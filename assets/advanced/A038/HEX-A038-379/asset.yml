@@ -1,12 +1,14 @@
 id: HEX-A038-379
+concept: 'Ecocardiograma: janelas básicas'
 cycle: A038
-layer: A
-concept: "Ecocardiograma: janelas básicas"
+layer: advanced
 status: generated
-canonical_source: HEX-G018-179
-prompt_canonical: Infográfico médico vetorial mostrando posições do transdutor para janelas paraesternal longa, paraesternal curta, apical quatro câmaras e subcostal.
+origin: [HEX-G018-179]
+prompt: Infográfico médico vetorial mostrando posições do transdutor para janelas paraesternal longa, paraesternal curta, apical quatro câmaras e subcostal.
 alt: Tórax esquemático com quatro pontos coloridos e linhas para as janelas ecocardiográficas básicas.
-overlay: {title: "Ecocardiograma: janelas básicas", labels: [paraesternal longa, paraesternal curta, apical 4 câmaras, subcostal]}
-consumers: [Cardio, Ultrassom, Emergências, Educação]
+overlay:
+  title: 'Ecocardiograma: janelas básicas'
+  labels: [paraesternal longa, paraesternal curta, apical 4 câmaras, subcostal]
+audiences: [Cardiologia, Ultrassom, Emergências, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

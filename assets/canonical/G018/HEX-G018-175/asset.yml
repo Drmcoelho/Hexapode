@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre relaxamento e enchimento ventricular.
 alt: Ventriculo esquematico relaxado recebendo fluxo de enchimento.
-overlay: {title: Diastole, labels: [relaxamento, enchimento, valvas AV abertas]}
-consumers: [Cardio, Emergencias, Fisiologia, Educacao]
+overlay:
+  title: Diastole
+  labels: [relaxamento, enchimento, valvas AV abertas]
+audiences: [Cardiologia, Emergências, Fisiologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

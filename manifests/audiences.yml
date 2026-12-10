@@ -1,0 +1,106 @@
+# Vocabulário controlado de `audiences` em asset.yml.
+#
+# `audiences` substitui o antigo `consumers`: diz para QUEM a figura é útil
+# (disciplina, cenário, público). NÃO é vínculo com módulo: isso é `integrations`
+# (ver manifests/arms.yml e docs/VALIDACAO.md).
+#
+# Nomes de braço que apareciam em `consumers` (Respira, Ventila) viraram
+# `arm_hints` — pista de braço, não vínculo.
+#
+# `aliases` registra as grafias antigas unificadas pela normalização. Só
+# variação de grafia/acentuação ou abreviação inequívoca foi fundida; rótulos
+# próximos mas não idênticos (Clínica × Clínica Médica × Medicina Interna,
+# Educação × Ensino × Ensino Médico, UTI × Terapia Intensiva) ficaram separados
+# de propósito: a fusão é decisão editorial do dono.
+schema_version: 1
+aliases:
+  Emergencias: Emergências
+  Emergência: Emergências
+  Emergencia: Emergências
+  Educacao: Educação
+  Clinica: Clínica
+  Medicina_Interna: Medicina Interna
+  Hexagono: Hexágono
+  Reabilitacao: Reabilitação
+  ViaAerea: Via Aérea
+  Pneumo: Pneumologia
+  Nefro: Nefrologia
+  Farmaco: Farmacologia
+  Cardio: Cardiologia
+  Neuro: Neurologia
+  USG: Ultrassom
+arm_names:
+  Respira: respira
+  Ventila: ventila
+# Rótulos de destino desconhecido: mantidos, mas listados para decisão do dono.
+unknown_destinations: [Hexágono, Hexaconsulta, Hexaconecta, all]
+vocabulary:
+- Alergia
+- Anatomia
+- Anestesia
+- Cardiologia
+- Cirurgia
+- Cirurgia Torácica
+- Cirurgia Vascular
+- Clínica
+- Clínica Médica
+- Cuidados Paliativos
+- Dermatologia
+- ECG
+- Ecocardiografia
+- Educação
+- Emergências
+- Endocrinologia
+- Enfermagem
+- Ensino
+- Ensino Médico
+- Farmacologia
+- Farmácia Clínica
+- Fisiologia
+- Fisioterapia
+- Fonoaudiologia
+- Física
+- Gasometria
+- Gastro
+- Geriatria
+- Hematologia
+- Hemodinâmica
+- Hepatologia
+- Hexaconecta
+- Hexaconsulta
+- Hexágono
+- Histologia
+- Imagem
+- Imunologia
+- Infectologia
+- Medicina Interna
+- Nefrologia
+- Neonatologia
+- Neurologia
+- Nutrição
+- Obesidade
+- Obstetrícia
+- Oncologia
+- Ortopedia
+- Patologia
+- Pediatria
+- Pneumologia
+- Procedimentos
+- Psiquiatria
+- Qualidade
+- Radiologia
+- Reabilitação
+- Reumatologia
+- Sepse
+- Sono
+- Terapia Intensiva
+- Terapêutica Intensiva
+- Terapêuticas
+- Toxicologia
+- Trauma
+- UTI
+- Ultrassom
+- Vascular
+- Ventilação
+- Via Aérea
+- all

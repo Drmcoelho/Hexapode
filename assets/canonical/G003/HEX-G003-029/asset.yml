@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Mapa vetorial da drenagem linfática pulmonar desde plexos superficiais e profundos até linfonodos hilares.
 alt: Drenagem linfática pulmonar esquemática dos plexos periféricos aos linfonodos hilares e mediastinais.
-overlay: {embedded_in: base-art.svg, labels: [Plexo superficial, Plexo profundo, Linfonodos hilares]}
-consumers: [Respira, Ventila, Pneumologia, Oncologia, Anatomia]
+overlay:
+  embedded: true
+  labels: [Plexo superficial, Plexo profundo, Linfonodos hilares]
+audiences: [Pneumologia, Oncologia, Anatomia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

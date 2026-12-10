@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial dos brônquios principais e lobares, destacando a assimetria angular direita-esquerda.
 alt: Brônquios principais e lobares esquemáticos, com maior verticalidade do brônquio direito.
-overlay: {embedded_in: base-art.svg, labels: [Brônquio direito, Brônquio esquerdo, Divisões lobares]}
-consumers: [Respira, Ventila, ViaAerea, Emergencia]
+overlay:
+  embedded: true
+  labels: [Brônquio direito, Brônquio esquerdo, Divisões lobares]
+audiences: [Via Aérea, Emergências]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

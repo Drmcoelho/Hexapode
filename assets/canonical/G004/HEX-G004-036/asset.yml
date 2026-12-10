@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Curvas vetoriais comparando alta e baixa elastância no sistema respiratório.
 alt: Tendência do sistema respiratório de retornar ao volume de repouso, inversa da complacência.
-overlay: {embedded_in: base-art.svg, labels: [E = ΔP / ΔV, Recuo elástico, Alta em pulmão rígido]}
-consumers: [Respira, Ventila, Fisiologia, Pneumologia]
+overlay:
+  embedded: true
+  labels: [E = ΔP / ΔV, Recuo elástico, Alta em pulmão rígido]
+audiences: [Fisiologia, Pneumologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

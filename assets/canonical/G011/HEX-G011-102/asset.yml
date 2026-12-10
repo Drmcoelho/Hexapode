@@ -3,10 +3,10 @@ concept: Cormack-Lehane
 cycle: G011
 layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded-svg
-prompt: "Prancha Hexápode com graus I-IV de Cormack-Lehane e visualização laríngea esquemática."
-alt: "Quatro vistas esquemáticas mostram glote completa, glote parcial, apenas epiglote e ausência de epiglote visível."
-consumers: [Via Aérea, Emergências, Anestesia, Terapia Intensiva, Educação]
-review: {visual_consistency: pending, clinical_accuracy: pending, accessibility: present, responsive_legibility: pending}
+prompt: Prancha Hexápode com graus I-IV de Cormack-Lehane e visualização laríngea esquemática.
+alt: Quatro vistas esquemáticas mostram glote completa, glote parcial, apenas epiglote e ausência de epiglote visível.
+overlay:
+  embedded: true
+audiences: [Via Aérea, Emergências, Anestesia, Terapia Intensiva, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: ready, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

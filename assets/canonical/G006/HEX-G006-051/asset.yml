@@ -1,12 +1,13 @@
 id: HEX-G006-051
 concept: Ventilador
+cycle: G006
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando ventilador mecânico, tela, controles, circuito e entrega de suporte ao paciente.
-alt: >-
-  Ventilador esquemático em azul ligado por circuito teal a um paciente, com tela de curvas e legenda cromática.
-consumers: [Ventila, Respira, Emergencias, Pediatria, UTI, Anestesia]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando ventilador mecânico, tela, controles, circuito e entrega de suporte ao paciente.
+alt: Ventilador esquemático em azul ligado por circuito teal a um paciente, com tela de curvas e legenda cromática.
+overlay:
+  embedded: true
+audiences: [Emergências, Pediatria, UTI, Anestesia]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

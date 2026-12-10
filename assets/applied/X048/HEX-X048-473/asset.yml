@@ -1,12 +1,15 @@
 id: HEX-X048-473
+concept: PSV aplicado
 cycle: X048
-layer: X
+layer: applied
 status: generated
-concept: "PSV aplicado"
-source_asset: HEX-G008-073
-canonical_prompt: "Infográfico vetorial didático sobre modo espontâneo assistido por pressão, com início pelo esforço respiratório, assistência inspiratória e término por redução do fluxo; paleta Hexápode; português."
-alt_text: "Esquema de modo espontâneo assistido por pressão com esforço respiratório, assistência e término por fluxo."
-overlay: {embedded: true, labels: [esforço respiratório, assistência inspiratória, fluxo desacelerado, término por fluxo, avaliação clínica]}
-consumers: [Hexagono, Hexaconsulta, Hexaconecta, Clinica, UTI, Emergencias, Respira, Ventila, Pneumo, Educacao]
+origin: [HEX-G008-073]
+prompt: Infográfico vetorial didático sobre modo espontâneo assistido por pressão, com início pelo esforço respiratório, assistência inspiratória e término por redução do fluxo; paleta Hexápode; português.
+alt: Esquema de modo espontâneo assistido por pressão com esforço respiratório, assistência e término por fluxo.
+overlay:
+  embedded: true
+  labels: [esforço respiratório, assistência inspiratória, fluxo desacelerado, término por fluxo, avaliação clínica]
+audiences: [Hexágono, Hexaconsulta, Hexaconecta, Clínica, UTI, Emergências, Pneumologia, Educação]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

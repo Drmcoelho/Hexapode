@@ -3,10 +3,11 @@ concept: Compensações
 cycle: G012
 layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded-svg
-prompt: "Prancha editorial Hexápode com regras de compensação nos distúrbios metabólicos e respiratórios, incluindo fórmula de Winter."
-alt: "Quatro painéis resumem compensação na acidose e alcalose metabólicas e em distúrbios respiratórios agudos e crônicos."
-consumers: [Emergências, Terapia Intensiva, Nefrologia, Respira, Ventila, Pediatria, Educação]
-review: {visual_consistency: pending, clinical_accuracy: pending, accessibility: present, responsive_legibility: pending}
+prompt: Prancha editorial Hexápode com regras de compensação nos distúrbios metabólicos e respiratórios, incluindo fórmula de Winter.
+alt: Quatro painéis resumem compensação na acidose e alcalose metabólicas e em distúrbios respiratórios agudos e crônicos.
+overlay:
+  embedded: true
+audiences: [Emergências, Terapia Intensiva, Nefrologia, Pediatria, Educação]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: ready, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

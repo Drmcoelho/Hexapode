@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode comparando célula epitelial, neurônio, eritrócito e célula muscular.
 alt: Quatro painéis mostram formas celulares adaptadas a barreira, sinalização, transporte gasoso e contração.
-overlay: {title: Células, labels: [epitelial, neurônio, eritrócito, muscular]}
-consumers: [Respira, Ventila, Cardio, Neuro, Nefrologia, Farmacologia, Educação]
+overlay:
+  title: Células
+  labels: [epitelial, neurônio, eritrócito, muscular]
+audiences: [Cardiologia, Neurologia, Nefrologia, Farmacologia, Educação]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

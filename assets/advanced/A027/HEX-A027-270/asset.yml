@@ -3,10 +3,13 @@ concept: Driving pressure avançada
 cycle: A027
 layer: advanced
 status: generated
-canonical_origin: HEX-G007-070
+origin: [HEX-G007-070]
 prompt: Prancha médica vetorial didática sobre driving pressure como diferença entre Pplat e PEEP.
 alt: Diagrama de pressão destacando Pplat, PEEP e a diferença vertical correspondente à driving pressure.
-overlay: {title: Driving pressure avançada, labels: [Pplat, PEEP, ΔP]}
-consumers: [Ventila, UTI, Emergências, Fisiologia]
+overlay:
+  title: Driving pressure avançada
+  labels: [Pplat, PEEP, ΔP]
+audiences: [UTI, Emergências, Fisiologia]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

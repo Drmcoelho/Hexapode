@@ -1,12 +1,15 @@
 id: HEX-X047-466
+concept: Pausa inspiratória e plateau
 cycle: X047
-layer: X
+layer: applied
 status: generated
-concept: "Pausa inspiratória e plateau"
-source_asset: HEX-G007-066
-canonical_prompt: "Ilustração médica vetorial didática de pausa inspiratória, pressão de pico, plateau, PEEP e driving pressure; paleta Hexápode; português."
-alt_text: "Curva de pressão mostrando pressão de pico, pausa inspiratória, plateau e PEEP."
-overlay: {embedded: true, labels: [Ppico, Pplat, PEEP, pausa inspiratória, driving pressure]}
-consumers: [Hexagono, Hexaconsulta, Hexaconecta, Clinica, UTI, Emergencias, Respira, Ventila, Cardio, Trauma, Educacao]
+origin: [HEX-G007-066]
+prompt: Ilustração médica vetorial didática de pausa inspiratória, pressão de pico, plateau, PEEP e driving pressure; paleta Hexápode; português.
+alt: Curva de pressão mostrando pressão de pico, pausa inspiratória, plateau e PEEP.
+overlay:
+  embedded: true
+  labels: [Ppico, Pplat, PEEP, pausa inspiratória, driving pressure]
+audiences: [Hexágono, Hexaconsulta, Hexaconecta, Clínica, UTI, Emergências, Cardiologia, Trauma, Educação]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial de esterno, costelas e vértebras com vetores de expansão em alça de balde e bomba d'água.
 alt: Caixa torácica esquemática com esterno, costelas e vetores de expansão respiratória.
-overlay: {embedded_in: base-art.svg, labels: [Esterno, Alça de balde, Bomba d'água]}
-consumers: [Respira, Ventila, Trauma, Anatomia]
+overlay:
+  embedded: true
+  labels: [Esterno, Alça de balde, Bomba d'água]
+audiences: [Trauma, Anatomia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

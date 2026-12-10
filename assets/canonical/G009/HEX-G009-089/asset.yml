@@ -1,15 +1,15 @@
 id: HEX-G009-089
+concept: Auto-PEEP dinâmica
 cycle: G009
 layer: canonical
-concept: Auto-PEEP dinâmica
-title: Auto-PEEP dinâmica
 status: generated
-source: assets/canonical/G009/HEX-G009-089/base-art.svg
-prompt: >-
-  Prancha vetorial mostrando fluxo expiratório sem retorno a zero, hiperinsuflação dinâmica e intervenções.
-alt: >-
-  Infográfico de auto-PEEP dinâmica com expiração incompleta e aumento progressivo do volume pulmonar.
-overlay: {embedded: true, editable: true}
-consumers: [Ventila, Respira, Emergências]
-review: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete}
+prompt: Prancha vetorial mostrando fluxo expiratório sem retorno a zero, hiperinsuflação dinâmica e intervenções.
+alt: Infográfico de auto-PEEP dinâmica com expiração incompleta e aumento progressivo do volume pulmonar.
+overlay:
+  title: Auto-PEEP dinâmica
+  embedded: true
+  editable: true
+audiences: [Emergências]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

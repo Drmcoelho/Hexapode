@@ -1,13 +1,15 @@
 id: HEX-G008-076
+concept: APRV
 cycle: G008
 layer: canonical
-concept: APRV
-title: Ventilação com liberação de pressão
 status: generated
-source: assets/canonical/G008/HEX-G008-076/base-art.svg
 prompt: Prancha vetorial canônica sobre APRV com P high, T high, release e respiração espontânea.
 alt: Infográfico sobre APRV mostrando pressão alta prolongada e liberações breves.
-overlay: {embedded: true, editable: true}
-consumers: [Ventila, Respira, Emergências]
-review: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete}
+overlay:
+  title: Ventilação com liberação de pressão
+  embedded: true
+  editable: true
+audiences: [Emergências]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

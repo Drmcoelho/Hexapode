@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode sobre diálise peritoneal, bolsa, cateter, cavidade e trocas por difusão e osmose.
 alt: Bolsa de dialisato conectada à cavidade peritoneal por cateter.
-overlay: {title: Diálise peritoneal, subtitle: Peritônio como membrana}
-consumers: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
+overlay:
+  title: Diálise peritoneal
+  subtitle: Peritônio como membrana
+audiences: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

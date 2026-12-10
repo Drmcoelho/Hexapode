@@ -1,7 +1,10 @@
 id: HEX-G001-003
 concept: Biblioteca de ícones
+cycle: G001
+layer: canonical
 status: generated
 prompt: Ícones médicos lineares com traço uniforme e leitura em 24 px.
 alt: Dez glifos médicos lineares do sistema Hexápode.
-consumers: [all]
+audiences: [all]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}
