@@ -1,0 +1,45 @@
+# Registro dos braços consumidores do Hexápode.
+#
+# É a única lista de destinos válidos para `integrations:` em asset.yml.
+# Um vínculo {arm, module, fig} só é aceito se:
+#   - `arm` estiver listado aqui;
+#   - `module` casar com `module_pattern` (caminho relativo à raiz do repo do braço);
+#   - `fig` for inteiro >= 1 (a figura aparece no módulo como "Fig. N").
+#
+# A verificação do lado do braço (o módulo existe e de fato exibe a figura
+# com data-hex="HEX-...") é feita por scripts/check_arm_integration.py,
+# rodado contra um checkout do repositório do braço.
+schema_version: 1
+arms:
+  respira:
+    name: Respira
+    repo: Drmcoelho/Respira
+    pages: https://drmcoelho.github.io/Respira/
+    module_pattern: '^(mvp(10|[1-9])(-interativo)?|respira-(ponte|ocupacional)-[0-9]{2}-[a-z0-9-]+|respira-ocupacional-exploracao|atlas|modules/respira-[0-9]{2}-[a-z0-9-]+)\.html$'
+  ventila:
+    name: Ventila
+    repo: Drmcoelho/Respira
+    pages: https://drmcoelho.github.io/Respira/ventila.html
+    module_pattern: '^ventila([0-9]|1[0-9]|2[0-9])\.html$'
+  perfunde:
+    name: Perfunde · Choca
+    repo: Drmcoelho/Choca
+    pages: https://drmcoelho.github.io/Choca/
+    module_pattern: '^perfunde([0-9]|[12][0-9]|30)[a-h]?\.html$'
+  filtra:
+    name: Filtra
+    repo: Drmcoelho/Filtra
+    pages: https://drmcoelho.github.io/Filtra/
+    # Metade FILTRA: M0–M18
+    module_pattern: '^filtra([0-9]|1[0-8])\.html$'
+  dialisa:
+    name: Dialisa
+    repo: Drmcoelho/Filtra
+    pages: https://drmcoelho.github.io/Filtra/dialisa.html
+    # Metade DIALISA: M19–M39 (mesmo repositório, numeração contínua)
+    module_pattern: '^filtra(19|2[0-9]|3[0-9])\.html$'
+  cad:
+    name: CAD 360
+    repo: Drmcoelho/CAD
+    pages: https://drmcoelho.github.io/CAD/
+    module_pattern: '^(app|tratado|painel)/index\.html$|^pranchas/lote[0-9]+/.+\.(svg|html)$'

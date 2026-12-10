@@ -1,0 +1,55 @@
+# Esquema canônico de assets/<camada>/<ciclo>/<HEX-ID>/asset.yml
+#
+# Lido por scripts/validate_assets.py. Mudou o esquema? Edite aqui (um lugar)
+# e rode `python scripts/validate_assets.py`.
+schema_version: 1
+
+layers:
+  G: {folder: canonical, range: [1, 200]}
+  A: {folder: advanced, range: [201, 400]}
+  X: {folder: applied, range: [401, 600]}
+
+# Campos que todo asset.yml deve ter. Ausência em `required` = erro.
+required: [id, concept, status]
+
+# Campos esperados. Ausência = aviso (ratchet pela baseline).
+expected: [cycle, layer, prompt, alt, overlay, review_gates]
+
+# Nomes divergentes encontrados no acervo → nome canônico.
+# O validador aceita o alias (não quebra), mas avisa (META_ALIAS).
+aliases:
+  alt_text: alt
+  canonical_prompt: prompt
+  prompt_canonical: prompt
+  canonical_origin: origin
+  canonical_source: origin
+  source_canonical: origin
+  source_asset: origin
+  advanced_origin: origin
+  advanced_source: origin
+
+statuses: [planned, prompt_ready, generated, overlay_ready, reviewed, approved, integrated, blocked]
+
+review_gates:
+  names: [visual_consistency, clinical_accuracy, didactic_function, accessibility, responsive_legibility, metadata_completeness, no_duplication]
+  values: [pending, ready, complete, approved, rejected]
+  # Só estes valores contam como portão aprovado.
+  passing: [complete, approved]
+
+# Portão de status: o que cada status exige.
+status_gates:
+  reviewed: {gates_not: [pending]}
+  approved: {gates_all_in_passing: true, exports_on_disk: true}
+  integrated: {gates_all_in_passing: true, exports_on_disk: true, integrations_min: 1}
+
+# Arquivos de exportação exigidos para aprovação (relativos à pasta do ativo).
+exports_required_for_approval: [base-art.png, thumbnail.webp]
+
+# `consumers` é legado: rótulos livres de disciplina, NÃO vínculo verificável.
+# O vínculo verificável é `integrations`, contra manifests/arms.yml:
+#   integrations:
+#     - {arm: ventila, module: ventila17.html, fig: 3}
+deprecated: [consumers]
+
+# SVG abaixo deste tamanho é sinalizado como provável esboço (SVG_STUB).
+svg_stub_bytes: 1300

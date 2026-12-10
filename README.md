@@ -45,3 +45,8 @@ Cada ciclo produz exatamente 10 imagens. O programa completo contém 60 ciclos.
 ## Repositórios consumidores
 
 Respira e Ventila deram origem histórica ao projeto, mas não possuem prioridade estrutural sobre os demais braços. O Hexápode é a fonte canônica comum.
+
+## Validação
+
+`python scripts/validate_assets.py` é o portão de integridade (schema, duplicatas, status, vínculo com os
+braços). Roda no CI a cada push. Ver `docs/VALIDACAO.md`.
