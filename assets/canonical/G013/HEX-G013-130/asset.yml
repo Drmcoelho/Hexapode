@@ -3,12 +3,12 @@ concept: Oferta de oxigênio
 cycle: G013
 layer: canonical
 status: generated
-prompt: >-
-  Prancha vetorial Hexápode sobre oferta sistêmica de oxigênio, débito cardíaco, conteúdo arterial e contribuição predominante da hemoglobina e saturação.
+prompt: Prancha vetorial Hexápode sobre oferta sistêmica de oxigênio, débito cardíaco, conteúdo arterial e contribuição predominante da hemoglobina e saturação.
 alt: Equação visual da oferta de oxigênio combinando débito cardíaco e conteúdo arterial de oxigênio, seguida do trajeto pulmão-sangue-fluxo-tecido.
 overlay:
   title: Oferta de oxigênio
   labels: [DO₂, débito cardíaco, CaO₂, hemoglobina, saturação]
-consumers: [Cardio, Emergências, Ventila, Nefrologia, Fisiologia]
+audiences: [Cardiologia, Emergências, Nefrologia, Fisiologia]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

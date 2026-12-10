@@ -3,13 +3,13 @@ concept: Derrame pleural — fisiopatologia
 cycle: A030
 layer: advanced
 status: generated
-prompt: >-
-  Prancha didática avançada sobre derrame pleural, comparando transudato e exsudato, mecanismos de formação e repercussões ventilatórias.
+origin: [HEX-G010-096]
+prompt: Prancha didática avançada sobre derrame pleural, comparando transudato e exsudato, mecanismos de formação e repercussões ventilatórias.
 alt: Comparação entre derrame transudativo azul e exsudativo avermelhado com compressão pulmonar.
 overlay:
   title: Derrame pleural — fisiopatologia
   labels: [transudato, exsudato, pressão hidrostática, permeabilidade, compressão]
-consumers: [Respira, Ventila, Emergências, Pneumologia, Ultrassom, Medicina Interna]
-source_canonical: HEX-G010-096
+audiences: [Emergências, Pneumologia, Ultrassom, Medicina Interna]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

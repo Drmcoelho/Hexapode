@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Mapa vetorial dos segmentos broncopulmonares em vistas anterior e posterior, com codificação cromática.
 alt: Mapa esquemático dos segmentos broncopulmonares por lobo em vistas anterior e posterior.
-overlay: {embedded_in: base-art.svg, labels: [Segmentos por lobo, Vista esquemática, Codificação cromática]}
-consumers: [Respira, Ventila, Pneumologia, Cirurgia Torácica, Anatomia]
+overlay:
+  embedded: true
+  labels: [Segmentos por lobo, Vista esquemática, Codificação cromática]
+audiences: [Pneumologia, Cirurgia Torácica, Anatomia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

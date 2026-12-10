@@ -1,13 +1,15 @@
 id: HEX-A037-366
-cycle: A037
-layer: A
 concept: Hemisférios e localização funcional
+cycle: A037
+layer: advanced
 status: generated
-source_asset: HEX-G017-166
-source: assets/advanced/A037/HEX-A037-366/base-art.svg
-prompt_canonical: Mapa vetorial didático de áreas funcionais corticais e lateralização clínica.
+origin: [HEX-G017-166]
+prompt: Mapa vetorial didático de áreas funcionais corticais e lateralização clínica.
 alt: Hemisfério cerebral com regiões frontal, parietal, temporal e occipital destacadas.
-overlay: {embedded: true, language: pt-BR, labels: [motor, sensitivo, linguagem, visão, atenção]}
-consumers: [Neuro, Trauma, Emergências, Educação]
+overlay:
+  embedded: true
+  language: pt-BR
+  labels: [motor, sensitivo, linguagem, visão, atenção]
+audiences: [Neurologia, Trauma, Emergências, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

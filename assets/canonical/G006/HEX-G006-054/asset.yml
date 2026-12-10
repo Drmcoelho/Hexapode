@@ -1,12 +1,13 @@
 id: HEX-G006-054
 concept: Traqueostomia
+cycle: G006
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando cânula de traqueostomia com flange cervical, cuff, balonete piloto e conector.
-alt: >-
-  Cânula de traqueostomia esquemática em azul com flange, cuff teal, balonete piloto e conexão distal.
-consumers: [Ventila, UTI, Emergencias, Cirurgia, Fonoaudiologia, Reabilitacao]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando cânula de traqueostomia com flange cervical, cuff, balonete piloto e conector.
+alt: Cânula de traqueostomia esquemática em azul com flange, cuff teal, balonete piloto e conexão distal.
+overlay:
+  embedded: true
+audiences: [UTI, Emergências, Cirurgia, Fonoaudiologia, Reabilitação]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

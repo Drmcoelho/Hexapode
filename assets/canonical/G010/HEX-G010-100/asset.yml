@@ -1,9 +1,13 @@
 id: HEX-G010-100
 concept: Pneumonia esquemática
+cycle: G010
+layer: canonical
 status: generated
-prompt: "Pulmão vetorial com consolidação focal, inflamação e exsudato alveolar."
-alt: "Pulmão esquemático com área focal avermelhada de consolidação pneumônica."
-overlay: ["inflamação", "exsudato", "consolidação", "troca gasosa reduzida"]
-consumers: [Respira, Ventila, Emergencias, Pediatria, Medicina_Interna]
-files: {source: base-art.svg, png: pending, thumbnail: pending}
-review_gates: [visual_consistency, clinical_accuracy, didactic_function, accessibility, responsive_legibility, metadata_completeness]
+prompt: Pulmão vetorial com consolidação focal, inflamação e exsudato alveolar.
+alt: Pulmão esquemático com área focal avermelhada de consolidação pneumônica.
+overlay:
+  labels: [inflamação, exsudato, consolidação, troca gasosa reduzida]
+audiences: [Emergências, Pediatria, Medicina Interna]
+arm_hints: [respira, ventila]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

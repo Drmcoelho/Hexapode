@@ -1,12 +1,13 @@
 id: HEX-G005-046
 concept: Difusão
+cycle: G005
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando O₂ e CO₂ atravessando a membrana alvéolo-capilar segundo gradientes de pressão parcial.
-alt: >-
-  Painel com alvéolo acima e capilar abaixo, setas de O₂ descendo e de CO₂ subindo através da barreira.
-consumers: [Respira, Ventila, Fisiologia, Emergencias]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando O₂ e CO₂ atravessando a membrana alvéolo-capilar segundo gradientes de pressão parcial.
+alt: Painel com alvéolo acima e capilar abaixo, setas de O₂ descendo e de CO₂ subindo através da barreira.
+overlay:
+  embedded: true
+audiences: [Fisiologia, Emergências]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -3,10 +3,11 @@ concept: Cuff
 cycle: G011
 layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded-svg
-prompt: "Prancha Hexápode sobre cuff de tubo traqueal, faixa de pressão, riscos de pressão baixa e alta e reavaliação com manômetro."
-alt: "Tubo traqueal esquemático com cuff insuflado, linha para balão piloto e quadro comparando baixa pressão, faixa-alvo e alta pressão."
-consumers: [Via Aérea, Ventila, Emergências, Anestesia, Terapia Intensiva, Enfermagem, Educação]
-review: {visual_consistency: pending, clinical_accuracy: pending, accessibility: present, responsive_legibility: pending}
+prompt: Prancha Hexápode sobre cuff de tubo traqueal, faixa de pressão, riscos de pressão baixa e alta e reavaliação com manômetro.
+alt: Tubo traqueal esquemático com cuff insuflado, linha para balão piloto e quadro comparando baixa pressão, faixa-alvo e alta pressão.
+overlay:
+  embedded: true
+audiences: [Via Aérea, Emergências, Anestesia, Terapia Intensiva, Enfermagem, Educação]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: ready, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

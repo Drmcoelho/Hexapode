@@ -1,1 +1,14 @@
-{"id":"HEX-X057-569","concept":"O Porto da Difusão","cycle":"X057","layer":"applied","status":"generated","prompt":"Alvéolo como navio, membrana alvéolo-capilar como cais e hemoglobina como transporte aos tecidos; destacar gradiente, espessura, área e fluxo.","alt":"Porto metafórico em que oxigênio atravessa a membrana alvéolo-capilar e segue pela hemoglobina.","overlay":{"title":"O Porto da Difusão","labels":["gradiente","membrana","área","fluxo"]},"consumers":["Respira","Pneumologia","Fisiologia","UTI"],"source":"base-art.svg","exports_pending":["base-art.png","thumbnail.webp"]}
+id: HEX-X057-569
+concept: O Porto da Difusão
+cycle: X057
+layer: applied
+status: generated
+prompt: Alvéolo como navio, membrana alvéolo-capilar como cais e hemoglobina como transporte aos tecidos; destacar gradiente, espessura, área e fluxo.
+alt: Porto metafórico em que oxigênio atravessa a membrana alvéolo-capilar e segue pela hemoglobina.
+overlay:
+  title: O Porto da Difusão
+  labels: [gradiente, membrana, área, fluxo]
+audiences: [Pneumologia, Fisiologia, UTI]
+arm_hints: [respira]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

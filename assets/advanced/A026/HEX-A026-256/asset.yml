@@ -3,10 +3,13 @@ concept: Máscara total-face avançada
 cycle: A026
 layer: advanced
 status: generated
-canonical_origin: HEX-G006-056
+origin: [HEX-G006-056]
 prompt: Prancha didática vetorial sobre máscara total-face, distribuição de pressão, escape intencional e volume interno.
 alt: Máscara total-face cobrindo olhos, nariz e boca, com áreas de pressão.
-overlay: {title: Máscara total-face, labels: [pressão, escape, volume interno, vedação]}
-consumers: [Ventila, Respira, Emergências, Sono, Pediatria]
+overlay:
+  title: Máscara total-face
+  labels: [pressão, escape, volume interno, vedação]
+audiences: [Emergências, Sono, Pediatria]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode sobre hemodiálise, circuito extracorpóreo, dialisador, difusão e ultrafiltração.
 alt: Máquina, circuito sanguíneo e dialisador com fluxo de ida e retorno.
-overlay: {title: Hemodiálise, subtitle: Depuração extracorpórea}
-consumers: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
+overlay:
+  title: Hemodiálise
+  subtitle: Depuração extracorpórea
+audiences: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre valvas tricuspide, mitral, pulmonar e aortica.
 alt: Quatro valvas cardiacas esquematicas com abertura unidirecional.
-overlay: {title: Valvas, labels: [tricuspide, mitral, pulmonar, aortica]}
-consumers: [Cardio, Emergencias, Fisiologia, Educacao]
+overlay:
+  title: Valvas
+  labels: [tricuspide, mitral, pulmonar, aortica]
+audiences: [Cardiologia, Emergências, Fisiologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

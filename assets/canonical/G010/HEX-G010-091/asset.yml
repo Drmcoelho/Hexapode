@@ -1,9 +1,13 @@
 id: HEX-G010-091
 concept: SDRA
+cycle: G010
+layer: canonical
 status: generated
-prompt: "Prancha vetorial Hexápode sobre lesão alveolar difusa, edema, baixa complacência e shunt."
-alt: "Pulmões esquemáticos com áreas difusas de edema e lesão alveolar na SDRA."
-overlay: ["lesão alveolar difusa", "edema", "shunt", "baixa complacência"]
-consumers: [Respira, Ventila, Emergencias, Fisiologia, Medicina_Interna]
-files: {source: base-art.svg, png: pending, thumbnail: pending}
-review_gates: [visual_consistency, clinical_accuracy, didactic_function, accessibility, responsive_legibility, metadata_completeness]
+prompt: Prancha vetorial Hexápode sobre lesão alveolar difusa, edema, baixa complacência e shunt.
+alt: Pulmões esquemáticos com áreas difusas de edema e lesão alveolar na SDRA.
+overlay:
+  labels: [lesão alveolar difusa, edema, shunt, baixa complacência]
+audiences: [Emergências, Fisiologia, Medicina Interna]
+arm_hints: [respira, ventila]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

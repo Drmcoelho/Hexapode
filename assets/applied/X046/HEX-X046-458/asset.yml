@@ -1,12 +1,14 @@
 id: HEX-X046-458
+concept: Desfibrilador e cardioversão
 cycle: X046
-layer: X
+layer: applied
 status: generated
-concept: "Desfibrilador e cardioversão"
-source_asset: HEX-G006-058
-canonical_prompt: "Monitor-desfibrilador vetorial comparando desfibrilação, cardioversão sincronizada e marcapasso transcutâneo."
-alt_text: "Desfibrilador com traçado de ECG, energia selecionada e indicação dos três modos terapêuticos."
-overlay: {embedded: true, labels: [desfibrilação, sincronização, marcapasso, energia, pás, ECG]}
-consumers: [Clinica, UTI, Emergencias, Cardio, Trauma, Educacao]
+origin: [HEX-G006-058]
+prompt: Monitor-desfibrilador vetorial comparando desfibrilação, cardioversão sincronizada e marcapasso transcutâneo.
+alt: Desfibrilador com traçado de ECG, energia selecionada e indicação dos três modos terapêuticos.
+overlay:
+  embedded: true
+  labels: [desfibrilação, sincronização, marcapasso, energia, pás, ECG]
+audiences: [Clínica, UTI, Emergências, Cardiologia, Trauma, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

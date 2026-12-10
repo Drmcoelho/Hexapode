@@ -3,10 +3,13 @@ concept: Tubo orotraqueal avançado
 cycle: A026
 layer: advanced
 status: generated
-canonical_origin: HEX-G006-053
+origin: [HEX-G006-053]
 prompt: Prancha didática vetorial sobre tubo orotraqueal, cuff, ponta, carina e posicionamento seguro.
 alt: Tubo orotraqueal na traqueia com cuff e ponta acima da carina.
-overlay: {title: Tubo orotraqueal, labels: [cuff, ponta, carina, profundidade]}
-consumers: [Ventila, Emergências, Anestesia, Pediatria, Trauma]
+overlay:
+  title: Tubo orotraqueal
+  labels: [cuff, ponta, carina, profundidade]
+audiences: [Emergências, Anestesia, Pediatria, Trauma]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

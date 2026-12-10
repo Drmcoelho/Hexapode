@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode sobre alça de Henle, contracorrente e gradiente corticomedular.
 alt: Ramos descendente e ascendente com permeabilidade diferencial a água e NaCl.
-overlay: {title: Alça de Henle, subtitle: Gradiente corticomedular}
-consumers: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
+overlay:
+  title: Alça de Henle
+  subtitle: Gradiente corticomedular
+audiences: [Nefrologia, Emergências, Medicina Interna, Pediatria, Farmacologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre camadas pericardicas, cavidade e funcao de contencao.
 alt: Coracao esquematico envolto por pericardio visceral e parietal.
-overlay: {title: Pericardio, labels: [visceral, parietal, cavidade pericardica]}
-consumers: [Cardio, Emergencias, Fisiologia, Educacao]
+overlay:
+  title: Pericardio
+  labels: [visceral, parietal, cavidade pericardica]
+audiences: [Cardiologia, Emergências, Fisiologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

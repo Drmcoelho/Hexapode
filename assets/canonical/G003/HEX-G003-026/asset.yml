@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Corte microscópico esquemático de pneumócito tipo II com corpos lamelares, produção de surfactante e regeneração epitelial.
 alt: Pneumócito tipo II cúbico com corpos lamelares e secreção de surfactante no alvéolo.
-overlay: {embedded_in: base-art.svg, labels: [Pneumócito tipo II, Corpos lamelares, Secreção]}
-consumers: [Respira, Ventila, Pneumologia, Histologia, Neonatologia]
+overlay:
+  embedded: true
+  labels: [Pneumócito tipo II, Corpos lamelares, Secreção]
+audiences: [Pneumologia, Histologia, Neonatologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

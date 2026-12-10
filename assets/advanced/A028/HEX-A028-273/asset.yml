@@ -3,10 +3,13 @@ concept: PSV avançado
 cycle: A028
 layer: advanced
 status: generated
-canonical_origin: HEX-G008-73
+origin: [HEX-G008-073]
 prompt: Prancha médica didática sobre PSV, disparo pelo paciente, pressão de suporte e ciclagem por fluxo.
 alt: Curvas do suporte pressórico e quadro de interpretação clínica.
-overlay: {title: PSV avançado, labels: [disparo, pressão de suporte, ciclagem por fluxo, assincronia]}
-consumers: [Respira, Ventila, Emergências, Reabilitação, Pediatria]
+overlay:
+  title: PSV avançado
+  labels: [disparo, pressão de suporte, ciclagem por fluxo, assincronia]
+audiences: [Emergências, Reabilitação, Pediatria]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

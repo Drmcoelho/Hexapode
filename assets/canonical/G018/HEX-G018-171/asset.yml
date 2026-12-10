@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre anatomia cardiaca, quatro camaras, valvulas e grandes vasos.
 alt: Coracao esquematico com atrios, ventriculos, grandes vasos e fluxo sanguineo.
-overlay: {title: Coracao, labels: [AD, AE, VD, VE, aorta, arteria pulmonar]}
-consumers: [Cardio, Emergencias, Fisiologia, Farmacologia, Educacao]
+overlay:
+  title: Coracao
+  labels: [AD, AE, VD, VE, aorta, arteria pulmonar]
+audiences: [Cardiologia, Emergências, Fisiologia, Farmacologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

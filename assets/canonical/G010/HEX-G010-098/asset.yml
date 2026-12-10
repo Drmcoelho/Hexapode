@@ -1,9 +1,13 @@
 id: HEX-G010-098
 concept: Enfisema
+cycle: G010
+layer: canonical
 status: generated
-prompt: "Ácino normal versus enfisema com destruição septal e espaços aéreos aumentados."
-alt: "Comparação esquemática entre ácinos normais e espaço aéreo aumentado no enfisema."
-overlay: ["destruição septal", "hiperinsuflação", "perda elástica"]
-consumers: [Respira, Ventila, Fisiologia, Medicina_Interna]
-files: {source: base-art.svg, png: pending, thumbnail: pending}
-review_gates: [visual_consistency, clinical_accuracy, didactic_function, accessibility, responsive_legibility, metadata_completeness]
+prompt: Ácino normal versus enfisema com destruição septal e espaços aéreos aumentados.
+alt: Comparação esquemática entre ácinos normais e espaço aéreo aumentado no enfisema.
+overlay:
+  labels: [destruição septal, hiperinsuflação, perda elástica]
+audiences: [Fisiologia, Medicina Interna]
+arm_hints: [respira, ventila]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

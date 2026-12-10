@@ -2,15 +2,14 @@ id: HEX-X060-591
 concept: A Colmeia em Colapso
 cycle: X060
 layer: applied
-theme: Integração Clínica Final
 status: generated
-prompt: "Metáfora visual de anafilaxia como colmeia sistêmica em colapso, com prioridade para reconhecimento, tratamento de primeira linha, suporte de via aérea e reavaliação. Design Hexápode editorial vetorial."
-alt: "Colmeia em colapso representa anafilaxia e a necessidade de intervenção imediata."
+prompt: Metáfora visual de anafilaxia como colmeia sistêmica em colapso, com prioridade para reconhecimento, tratamento de primeira linha, suporte de via aérea e reavaliação. Design Hexápode editorial vetorial.
+alt: Colmeia em colapso representa anafilaxia e a necessidade de intervenção imediata.
 overlay:
   title: A Colmeia em Colapso
   subtitle: Anafilaxia
   takeaway: Trate primeiro o mecanismo que mata
   labels: [Reconhecer rápido, Tratamento de primeira linha, Via aérea, Reavaliar]
-consumers: [Emergências, Alergia, Via Aérea]
-source: base-art.svg
+audiences: [Emergências, Alergia, Via Aérea]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

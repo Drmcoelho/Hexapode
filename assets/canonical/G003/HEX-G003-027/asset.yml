@@ -5,7 +5,13 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial da camada de surfactante reduzindo tensão superficial e prevenindo colapso alveolar.
 alt: Camada de surfactante na interface ar-líquido com comparação entre alvéolo estável e tendência ao colapso.
-overlay: {embedded_in: base-art.svg, labels: [Com surfactante: estável, Sem surfactante: colapso, Tensão superficial]}
-consumers: [Respira, Ventila, Pneumologia, Fisiologia, Neonatologia]
+overlay:
+  embedded: true
+  labels:
+  - Com surfactante: estável
+  - Sem surfactante: colapso
+  - Tensão superficial
+audiences: [Pneumologia, Fisiologia, Neonatologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

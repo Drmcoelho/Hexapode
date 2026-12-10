@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Diagrama vetorial integrado da circulação pulmonar, do ventrículo direito ao átrio esquerdo, com zonas arterial, capilar e venosa.
 alt: Circulação pulmonar esquemática do coração direito aos pulmões e retorno oxigenado ao átrio esquerdo.
-overlay: {embedded_in: base-art.svg, labels: [Artéria pulmonar, Capilares, Veias pulmonares, Coração]}
-consumers: [Respira, Ventila, Cardio, Pneumologia, Fisiologia]
+overlay:
+  embedded: true
+  labels: [Artéria pulmonar, Capilares, Veias pulmonares, Coração]
+audiences: [Cardiologia, Pneumologia, Fisiologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

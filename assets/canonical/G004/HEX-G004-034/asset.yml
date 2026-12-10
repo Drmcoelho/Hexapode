@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Curva vetorial da pressão alveolar ao redor da pressão atmosférica durante inspiração e expiração.
 alt: Oscilação da pressão alveolar ao redor da pressão atmosférica durante inspiração e expiração.
-overlay: {embedded_in: base-art.svg, labels: [Zero no repouso, Negativa na inspiração, Positiva na expiração]}
-consumers: [Respira, Ventila, Fisiologia, UTI]
+overlay:
+  embedded: true
+  labels: [Zero no repouso, Negativa na inspiração, Positiva na expiração]
+audiences: [Fisiologia, UTI]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
-review: [visual_consistency, clinical_accuracy, didactic_function, accessibility]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

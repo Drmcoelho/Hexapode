@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial canônica Hexápode sobre pressão intracraniana e doutrina de Monro-Kellie.
 alt: Crânio com encéfalo, sangue e líquor, gráfico circular de volume fixo e seta indicando elevação da pressão intracraniana quando a compensação se esgota.
-overlay: {title: Pressão intracraniana, labels: [encéfalo, sangue, líquor, volume fixo, compensação esgotada]}
-consumers: [Neuro, Emergências, Trauma, Ventila, Educação]
+overlay:
+  title: Pressão intracraniana
+  labels: [encéfalo, sangue, líquor, volume fixo, compensação esgotada]
+audiences: [Neurologia, Emergências, Trauma, Educação]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

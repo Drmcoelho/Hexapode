@@ -1,0 +1,60 @@
+name: Validate assets
+
+# Portão de integridade da biblioteca de 600 ativos.
+# Só lê; não commita nada. Ver docs/VALIDACAO.md.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  library:
+    name: Biblioteca (schema, duplicatas, status, catraca)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pyyaml>=6'
+      - name: Testes do validador
+        run: python -m unittest discover -s tests -v
+      - name: asset.yml na forma canônica
+        run: python scripts/normalize_assets.py --check
+      - name: Plano de integração atualizado
+        run: python scripts/build_integration_plan.py --check
+      - name: Validar ativos
+        run: python scripts/validate_assets.py --json validation-report.json
+      - name: Relatório
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-report
+          path: validation-report.json
+          if-no-files-found: ignore
+
+  arms:
+    name: Vínculo com ${{ matrix.repo }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {repo: Drmcoelho/Respira, arms: 'respira,ventila'}
+          - {repo: Drmcoelho/Choca, arms: perfunde}
+          - {repo: Drmcoelho/Filtra, arms: 'filtra,dialisa'}
+          - {repo: Drmcoelho/CAD, arms: cad}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ matrix.repo }}
+          path: _arm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'pyyaml>=6'
+      - run: python scripts/check_arm_integration.py --arm-repo _arm --arms '${{ matrix.arms }}'

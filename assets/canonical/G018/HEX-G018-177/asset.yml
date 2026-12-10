@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre alteracoes de ritmo e conducao cardiaca.
 alt: Tracado eletrico esquematico comparando ritmo organizado e irregular.
-overlay: {title: Arritmias, labels: [frequencia, regularidade, origem, conducao]}
-consumers: [Cardio, Emergencias, Fisiologia, Educacao]
+overlay:
+  title: Arritmias
+  labels: [frequencia, regularidade, origem, conducao]
+audiences: [Cardiologia, Emergências, Fisiologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

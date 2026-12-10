@@ -1,15 +1,15 @@
 id: HEX-G009-088
+concept: Breath Stacking
 cycle: G009
 layer: canonical
-concept: Breath Stacking
-title: Breath Stacking
 status: generated
-source: assets/canonical/G009/HEX-G009-088/base-art.svg
-prompt: >-
-  Prancha vetorial mostrando soma de volumes por ciclos consecutivos sem expiração completa e riscos mecânicos.
-alt: >-
-  Infográfico de breath stacking com segundo ciclo antes do retorno do volume à linha de base.
-overlay: {embedded: true, editable: true}
-consumers: [Ventila, Respira, Emergências]
-review: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete}
+prompt: Prancha vetorial mostrando soma de volumes por ciclos consecutivos sem expiração completa e riscos mecânicos.
+alt: Infográfico de breath stacking com segundo ciclo antes do retorno do volume à linha de base.
+overlay:
+  title: Breath Stacking
+  embedded: true
+  editable: true
+audiences: [Emergências]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre falha de bomba, congestao e baixo debito.
 alt: Coracao esquematico com sinais de congestao e perfusao reduzida.
-overlay: {title: Insuficiencia cardiaca, labels: [baixo debito, congestao, perfusao]}
-consumers: [Cardio, Emergencias, Fisiologia, Farmacologia, Educacao]
+overlay:
+  title: Insuficiencia cardiaca
+  labels: [baixo debito, congestao, perfusao]
+audiences: [Cardiologia, Emergências, Fisiologia, Farmacologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

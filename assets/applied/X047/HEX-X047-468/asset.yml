@@ -1,12 +1,15 @@
 id: HEX-X047-468
+concept: 'Trigger: esforço do paciente'
 cycle: X047
-layer: X
+layer: applied
 status: generated
-concept: "Trigger: esforço do paciente"
-source_asset: HEX-G007-068
-canonical_prompt: "Ilustração médica vetorial didática de trigger ventilatório mostrando esforço do paciente, queda de pressão e ciclo assistido; paleta Hexápode; português."
-alt_text: "Esforço inspiratório do paciente reduz a pressão de base antes de o ventilador entregar o ciclo assistido."
-overlay: {embedded: true, labels: [esforço do paciente, trigger, ciclo assistido]}
-consumers: [Hexagono, Hexaconsulta, Hexaconecta, Clinica, UTI, Emergencias, Respira, Ventila, Cardio, Trauma, Educacao]
+origin: [HEX-G007-068]
+prompt: Ilustração médica vetorial didática de trigger ventilatório mostrando esforço do paciente, queda de pressão e ciclo assistido; paleta Hexápode; português.
+alt: Esforço inspiratório do paciente reduz a pressão de base antes de o ventilador entregar o ciclo assistido.
+overlay:
+  embedded: true
+  labels: [esforço do paciente, trigger, ciclo assistido]
+audiences: [Hexágono, Hexaconsulta, Hexaconecta, Clínica, UTI, Emergências, Cardiologia, Trauma, Educação]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

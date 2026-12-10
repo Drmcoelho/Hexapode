@@ -1,12 +1,13 @@
 id: HEX-G006-055
 concept: Máscara facial
+cycle: G006
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando máscara facial para suporte não invasivo, com almofada de vedação, cotovelo, tirantes e conexão.
-alt: >-
-  Máscara facial esquemática com almofada teal, conexão azul e quatro pontos de fixação.
-consumers: [Ventila, Respira, Emergencias, UTI, Anestesia, Pediatria]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando máscara facial para suporte não invasivo, com almofada de vedação, cotovelo, tirantes e conexão.
+alt: Máscara facial esquemática com almofada teal, conexão azul e quatro pontos de fixação.
+overlay:
+  embedded: true
+audiences: [Emergências, UTI, Anestesia, Pediatria]
+arm_hints: [ventila, respira]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

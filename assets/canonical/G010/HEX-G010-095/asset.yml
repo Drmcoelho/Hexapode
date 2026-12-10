@@ -1,9 +1,13 @@
 id: HEX-G010-095
 concept: Pneumotórax
+cycle: G010
+layer: canonical
 status: generated
-prompt: "Esquema vetorial de ar no espaço pleural comprimindo o pulmão ipsilateral."
-alt: "Pulmão comprimido por ar acumulado na cavidade pleural."
-overlay: ["ar pleural", "perda da pressão negativa", "colapso"]
-consumers: [Respira, Ventila, Emergencias, Trauma, Medicina_Interna]
-files: {source: base-art.svg, png: pending, thumbnail: pending}
-review_gates: [visual_consistency, clinical_accuracy, didactic_function, accessibility, responsive_legibility, metadata_completeness]
+prompt: Esquema vetorial de ar no espaço pleural comprimindo o pulmão ipsilateral.
+alt: Pulmão comprimido por ar acumulado na cavidade pleural.
+overlay:
+  labels: [ar pleural, perda da pressão negativa, colapso]
+audiences: [Emergências, Trauma, Medicina Interna]
+arm_hints: [respira, ventila]
+exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

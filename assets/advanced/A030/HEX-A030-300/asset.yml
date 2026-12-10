@@ -3,13 +3,13 @@ concept: Infecções respiratórias graves
 cycle: A030
 layer: advanced
 status: generated
-prompt: >-
-  Prancha didática avançada sobre infecções respiratórias graves, do patógeno à resposta imune, exsudato alveolar, shunt, SDRA e sepse.
+origin: [HEX-G010-100]
+prompt: Prancha didática avançada sobre infecções respiratórias graves, do patógeno à resposta imune, exsudato alveolar, shunt, SDRA e sepse.
 alt: Fluxo em quatro painéis mostra patógeno, ativação imune, alvéolo preenchido e possíveis desfechos graves.
 overlay:
   title: Infecções respiratórias graves
   labels: [patógeno, resposta imune, exsudato, shunt, SDRA, sepse]
-consumers: [Respira, Ventila, Emergências, Infectologia, Pediatria, Terapia Intensiva]
-source_canonical: HEX-G010-100
+audiences: [Emergências, Infectologia, Pediatria, Terapia Intensiva]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

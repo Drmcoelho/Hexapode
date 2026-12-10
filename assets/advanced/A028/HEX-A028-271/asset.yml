@@ -3,10 +3,13 @@ concept: VCV avançado
 cycle: A028
 layer: advanced
 status: generated
-canonical_origin: HEX-G008-71
+origin: [HEX-G008-071]
 prompt: Prancha médica didática sobre VCV, fluxo programado, volume alvo, pressão variável e alarmes.
 alt: Curvas do modo volume controlado e quadro de interpretação clínica.
-overlay: {title: VCV avançado, labels: [volume alvo, fluxo programado, pressão variável, alarmes]}
-consumers: [Respira, Ventila, Emergências, Anestesia, Pediatria]
+overlay:
+  title: VCV avançado
+  labels: [volume alvo, fluxo programado, pressão variável, alarmes]
+audiences: [Emergências, Anestesia, Pediatria]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

@@ -5,6 +5,9 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial sobre acumulacao pericardica e restricao ao enchimento.
 alt: Coracao esquematico comprimido por liquido pericardico.
-overlay: {title: Tamponamento, labels: [liquido pericardico, compressao, baixo debito]}
-consumers: [Cardio, Emergencias, Fisiologia, Educacao]
+overlay:
+  title: Tamponamento
+  labels: [liquido pericardico, compressao, baixo debito]
+audiences: [Cardiologia, Emergências, Fisiologia, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

@@ -1,14 +1,16 @@
 id: HEX-A040-394
-cycle: A040
-layer: A
 concept: Lesão nervosa e regeneração periférica
+cycle: A040
+layer: advanced
 status: generated
-canonical_source: HEX-G020-194
-prompt_canonical: Infográfico médico comparando neuropraxia, axonotmese, neurotmese, degeneração Walleriana e recuperação.
+origin: [HEX-G020-194]
+prompt: Infográfico médico comparando neuropraxia, axonotmese, neurotmese, degeneração Walleriana e recuperação.
 alt: Comparação visual dos três graus clássicos de lesão nervosa periférica.
 overlay:
   title: Lesão nervosa e regeneração periférica
   subtitle: Neuropraxia, axonotmese e neurotmese
   labels: [Neuropraxia, Axonotmese, Neurotmese, Walleriana, Remielinização, Recuperação]
-consumers: [Hexágono, Hexaconsulta, Hexaconecta, Respira, Ventila, Cardio, Trauma, Neuro, Nefro, USG, Farmaco]
+audiences: [Hexágono, Hexaconsulta, Hexaconecta, Cardiologia, Trauma, Neurologia, Nefrologia, Ultrassom, Farmacologia]
+arm_hints: [respira, ventila]
+exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

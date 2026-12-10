@@ -1,12 +1,13 @@
 id: HEX-G005-049
 concept: Curva da hemoglobina
+cycle: G005
+layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded_svg
-prompt: >-
-  Editorial vetorial Hexápode mostrando a curva sigmoide de dissociação oxi-hemoglobina, com trecho íngreme e platô identificados.
-alt: >-
-  Gráfico com saturação da hemoglobina no eixo vertical e pressão de oxigênio no horizontal, destacando trecho íngreme e platô.
-consumers: [Respira, Ventila, Cardio, Emergencias, Fisiologia]
-review: [visual_consistency, clinical_accuracy, accessibility]
+prompt: Editorial vetorial Hexápode mostrando a curva sigmoide de dissociação oxi-hemoglobina, com trecho íngreme e platô identificados.
+alt: Gráfico com saturação da hemoglobina no eixo vertical e pressão de oxigênio no horizontal, destacando trecho íngreme e platô.
+overlay:
+  embedded: true
+audiences: [Cardiologia, Emergências, Fisiologia]
+arm_hints: [respira, ventila]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}

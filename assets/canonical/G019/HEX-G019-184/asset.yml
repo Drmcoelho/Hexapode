@@ -5,7 +5,10 @@ layer: canonical
 status: generated
 prompt: Prancha vetorial Hexápode sobre sonda setorial, pequena janela e campo em leque.
 alt: Sonda setorial com campo em leque para ecocardiografia.
-overlay: {title: Sonda setorial, labels: [campo em leque, janela intercostal, ecocardiografia]}
-consumers: [USG, Cardio, Emergências, Ventila]
+overlay:
+  title: Sonda setorial
+  labels: [campo em leque, janela intercostal, ecocardiografia]
+audiences: [Ultrassom, Cardiologia, Emergências]
+arm_hints: [ventila]
 exports_pending: [base-art.png, thumbnail.webp]
 review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: pending, responsive_legibility: pending, metadata_completeness: complete, no_duplication: pending}

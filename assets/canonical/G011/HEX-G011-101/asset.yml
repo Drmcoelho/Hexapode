@@ -3,10 +3,10 @@ concept: Mallampati
 cycle: G011
 layer: canonical
 status: generated
-source: base-art.svg
-overlay: embedded-svg
-prompt: "Prancha editorial Hexápode comparando classes I-IV de Mallampati, com anatomia orofaríngea esquemática e nota de integração clínica."
-alt: "Quatro esquemas orofaríngeos mostram as classes I a IV de Mallampati e a redução progressiva das estruturas visíveis."
-consumers: [Via Aérea, Emergências, Anestesia, Terapia Intensiva, Pediatria, Educação]
-review: {visual_consistency: pending, clinical_accuracy: pending, accessibility: present, responsive_legibility: pending}
+prompt: Prancha editorial Hexápode comparando classes I-IV de Mallampati, com anatomia orofaríngea esquemática e nota de integração clínica.
+alt: Quatro esquemas orofaríngeos mostram as classes I a IV de Mallampati e a redução progressiva das estruturas visíveis.
+overlay:
+  embedded: true
+audiences: [Via Aérea, Emergências, Anestesia, Terapia Intensiva, Pediatria, Educação]
 exports_pending: [base-art.png, thumbnail.webp]
+review_gates: {visual_consistency: pending, clinical_accuracy: pending, didactic_function: pending, accessibility: ready, responsive_legibility: pending, metadata_completeness: pending, no_duplication: pending}
