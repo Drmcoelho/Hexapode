@@ -6,7 +6,7 @@ status: generated
 canonical_source: HEX-G016-154
 prompt: >-
   Prancha Hexápode sobre hipercalemia, membrana, progressão eletrocardiográfica e sequência terapêutica.
-alt: Hipercalemia com onda T apiculada e três etapas: cálcio, redistribuição e remoção.
+alt: "Hipercalemia com onda T apiculada e três etapas: cálcio, redistribuição e remoção."
 overlay:
   title: Hipercalemia
   subtitle: Membrana, ECG e sequência terapêutica
